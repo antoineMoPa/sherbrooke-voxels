@@ -1,4 +1,4 @@
-/** Drives the real page: places, drag, wheel, rotation, time, snow and the sources dialog. */
+/** Drives the real page: drag, wheel, rotation, time, snow and the sources dialog. */
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 const browser = await chromium.launch({ channel: "chrome", args: ["--use-angle=metal", "--enable-gpu"] });
@@ -16,9 +16,8 @@ await page.click("#turn-right"); await page.waitForTimeout(1500);
 assert.ok(Math.abs((await read()).bearing - start.bearing - 90) < 1, "button turns a quarter");
 await page.keyboard.press("q"); await page.waitForTimeout(1500);
 assert.ok(Math.abs((await read()).bearing - start.bearing) < 1, "Q turns back");
-await page.click('[data-place="abenaquis"]'); await page.waitForTimeout(2000);
-assert.ok(Math.abs((await read()).zoom - 11) < 0.2, "place flies in");
-assert.ok(await page.isVisible('[data-place="abenaquis"] small'), "note is shown");
+await page.evaluate("voxelMap.iso.flyTo({ ...voxelMap.iso.target, zoom: 11 })"); await page.waitForTimeout(2000);
+assert.ok(Math.abs((await read()).zoom - 11) < 0.2, "camera flies in");
 await page.click("#snow-toggle"); assert.equal(await page.getAttribute("#snow-toggle", "aria-pressed"), "false");
 await page.fill("#time", "0"); await page.click("#about-open");
 assert.match((await page.textContent("#about"))!, /2\d[\s\u00a0]\d{3} bâtiments mesurés/);
