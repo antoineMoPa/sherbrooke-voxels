@@ -91,11 +91,31 @@
       "topM": 7,
       "hex": "#c3bfb4",
       "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "N",
+      "alongPct": 36,
+      "widthM": 10,
+      "bottomM": 0,
+      "topM": 8.4,
+      "hex": "#9c4a3a",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 36,
+      "widthM": 5,
+      "bottomM": 5,
+      "topM": 6,
+      "hex": "#f2efe6",
+      "glows": false
     }
   ],
   "seenSides": [
     "S",
     "N"
   ],
-  "notes": "Former 1927 rail station: long one-storey red brick, grey plinth, arched windows, deep bracketed eaves, dark shingle hip roofs. Two-storey central pavilion on the track (S) side. West wing has pale dormers. Commons photos: C1 sees S, C2 sees N. Short E and W ends unseen."
+  "notes": "Former 1927 rail station: long one-storey red brick, grey plinth, arched windows, deep bracketed eaves, dark shingle hip roofs. Two-storey central pavilion on the track (S) side. West wing has pale dormers. Commons photos: C1 sees S, C2 sees N. Short E and W ends unseen. The market's event photo shows the two-storey pavilion and its white sign on the N side too."
 }

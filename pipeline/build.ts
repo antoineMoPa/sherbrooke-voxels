@@ -8,6 +8,7 @@ import { buildBridges } from "./bridges";
 import { COLUMNS_X, COLUMNS_Y, ORIGIN_X, ORIGIN_Y, projectLonLatToGrid, VOXEL } from "./config";
 import { buildBellevueCross, buildMenasenCross } from "./crosses";
 import { buildDams } from "./dams";
+import { decorateChristmasMarket } from "./christmasMarket";
 import { buildCenotaph } from "./cenotaph";
 import { measurePavementEdges } from "./edges";
 import { encodeFrame, encodeShapes } from "./buildingShapes";
@@ -51,6 +52,7 @@ const tree = hangFestiveLights(features, elevation, writer, lights);
 const [crossX, crossY] = buildBellevueCross(elevation, writer), [menasenX, menasenY] = buildMenasenCross(features, elevation, writer);
 
 const detail = new LandmarkWriter(BASE, FINE_CELL), [bravesX, bravesY] = buildCenotaph(elevation, detail);
+Object.assign(stats, decorateChristmasMarket(features, elevation, trees, detail, lights));
 const heroes = features.filter((f) => f.tags.building && f.kind !== "node" && specs.has(f.id));
 stats.footprintsAligned = alignment.aligned;
 stats.heroBuildings = heroes.length;
@@ -78,6 +80,7 @@ const places: Place[] = [
   describePlace("hotel-de-ville", "Hôtel de ville", "Façade de pierre éclairée en ambre.", findCentre(178827260), 9),
   describePlace("cathedrale", "Cathédrale Saint-Michel", "Éclairée en blanc froid.", findCentre(358618265), 7),
   describePlace("braves", "Monument aux Braves", "« L'ange à trois pattes », bronze et granit de Stanstead, 1926.", [bravesX, bravesY], 26),
+  describePlace("marche", "Marché de Noël de la Gare", "Du 14 novembre au 20 décembre 2026 : préaux chauffés, sapins coupés et globes lumineux au bord du lac.", locate(-71.89795, 45.39687), 15),
   describePlace("lac", "Lac des Nations", "Glace et eau libre tirées de l'image satellite du 6 février 2024.", locate(-71.9035, 45.3955), 4),
 ];
 

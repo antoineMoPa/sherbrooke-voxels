@@ -10,11 +10,10 @@ html, body { margin: 0; overscroll-behavior: none; -webkit-text-size-adjust: 100
 .label::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: var(--stem, 14px); background: var(--ink); opacity: .6; }
 header { position: fixed; left: 20px; top: 16px; pointer-events: none; text-shadow: 0 1px 8px rgba(5, 9, 24, .8); }
 h1 { margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -.01em; line-height: 1.1; }
-header p { margin: 4px 0 0; color: var(--ink); opacity: .85; }
 button { font: inherit; color: inherit; background: none; border: 0; border-radius: 4px; padding: 7px 10px; min-height: 34px; cursor: pointer; }
 button:hover { background: rgba(150, 175, 230, .18); }
 :focus-visible { outline: 2px solid #9fc0ff; outline-offset: 1px; }
-#places { position: fixed; left: 12px; top: 88px; display: flex; flex-direction: column; align-items: flex-start; background: var(--panel); border-radius: 6px; padding: 4px; max-width: 270px; }
+#places { position: fixed; left: 12px; top: 60px; display: flex; flex-direction: column; align-items: flex-start; background: var(--panel); border-radius: 6px; padding: 4px; max-width: 270px; }
 #places button { text-align: left; width: 100%; }
 #places button[aria-current="true"] { background: rgba(150, 175, 230, .18); }
 #places small { display: none; color: var(--dim); font-size: 12.5px; }
@@ -25,7 +24,6 @@ input[type=range] { width: 130px; accent-color: #9fc0ff; }
 #snow-toggle[aria-pressed="false"] { color: var(--dim); text-decoration: line-through; }
 #compass { position: relative; width: 34px; height: 34px; display: grid; place-items: center; }
 #compass i { position: absolute; left: 16px; top: 7px; width: 2px; height: 20px; transform-origin: 50% 50%; background: linear-gradient(var(--neon) 50%, var(--dim) 50%); }
-#compass b { position: absolute; font: 700 10px/10px system-ui; left: -4px; top: -11px; width: 10px; text-align: center; font-style: normal; }
 #loading { position: fixed; inset: 0; display: grid; place-items: center; background: #060a18; color: var(--dim); transition: opacity .5s; }
 #loading.done { opacity: 0; pointer-events: none; }
 dialog { background: #0d1429; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; max-width: 620px; width: calc(100% - 32px); max-height: 82vh; padding: 22px 24px; }
@@ -40,7 +38,7 @@ dialog form { text-align: right; margin-top: 12px; }
 @media (max-width: 720px), (max-height: 480px) {
   button { min-width: 44px; min-height: 44px; padding: 8px 10px; }
   button:hover { background: none; } button:active { background: rgba(150, 175, 230, .28); }
-  header { left: calc(14px + env(safe-area-inset-left)); top: calc(10px + env(safe-area-inset-top)); } header p { display: none; } h1 { font-size: 22px; }
+  header { left: calc(14px + env(safe-area-inset-left)); top: calc(10px + env(safe-area-inset-top)); } h1 { font-size: 22px; }
   #places { left: 0; right: 0; top: calc(44px + env(safe-area-inset-top)); max-width: none; flex-direction: row; align-items: stretch; gap: 6px; overflow-x: auto; overscroll-behavior-x: contain; scroll-padding: 12px; scrollbar-width: none; background: none; border-radius: 0; padding: 4px calc(12px + env(safe-area-inset-right)) 4px calc(12px + env(safe-area-inset-left)); }
   #places button { flex: none; width: auto; white-space: nowrap; background: var(--panel); border-radius: 22px; padding: 8px 14px; }
   #places button[aria-current="true"] { background: #2b3a66; } #places button[aria-current="true"] small { display: none; }

@@ -73,14 +73,14 @@ async function startMap(): Promise<void> {
   const start = places.find((p) => p.id === query.get("place"));
   if (start) { iso.flyTo({ ...start, zoom: read("zoom", start.zoom) }); iso.jump(); }
 
-  const needle = find("compass").querySelector("i")!, letter = find("compass").querySelector("b")!;
+  const needle = find("compass").querySelector("i")!;
   const isTouch = matchMedia("(pointer: coarse)").matches; let last = performance.now(), frames = 0; const frameTimes: number[] = [];
   const renderFrame = (now: number) => {
     const delta = Math.min(0.1, (now - last) / 1000); frameTimes.push(now - last); if (frameTimes.length > 60) frameTimes.shift(); last = now;
     if (isTouch && sharpest > 1.25 && frameTimes.length === 60 && world.isSettled() && frameTimes.reduce((a, b) => a + b, 0) / 60 > 30) { sharpest -= 0.375; frameTimes.length = 0; resize(); }   // slower phones trade sharpness for smooth panning
     iso.update(delta); world.updateDetail(iso.camera, iso.zoom * renderer.getPixelRatio()); world.animate(now / 1000, iso.camera);
     composer.render(delta); snowfall.draw(delta, now / 1000); updateLabels(iso);
-    needle.style.transform = `rotate(${-iso.bearing}deg)`; letter.style.transform = `rotate(${iso.bearing}deg)`;
+    needle.style.transform = `rotate(${-iso.bearing}deg)`;
     if (++frames > 3 && world.isSettled()) find("loading").classList.add("done");
   };
   renderer.setAnimationLoop(renderFrame);

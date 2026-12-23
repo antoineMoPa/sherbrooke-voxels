@@ -82,6 +82,15 @@
    "zoom": 26
   },
   {
+   "id": "marche",
+   "name": "Marché de Noël de la Gare",
+   "note": "Du 14 novembre au 20 décembre 2026 : préaux chauffés, sapins coupés et globes lumineux au bord du lac.",
+   "x": 2271.8926686771447,
+   "y": 1973.4886779235676,
+   "z": 25,
+   "zoom": 15
+  },
+  {
    "id": "lac",
    "name": "Lac des Nations",
    "note": "Glace et eau libre tirées de l'image satellite du 6 février 2024.",
@@ -107,9 +116,12 @@
   "lampsMappedInOsm": 511,
   "lampsInferred": 12785,
   "masts": 11,
+  "marketGlobes": 36,
+  "marketFirs": 24,
+  "marketConifers": 2,
   "footprintsAligned": 23774,
   "heroBuildings": 54,
-  "heroRuns": 103827
+  "heroRuns": 103832
  },
  "firstShapeFrame": 55,
  "start": [
@@ -129,6 +141,7 @@
   "#55534f",
   "#4b4945",
   "#c3bfb4",
+  "#f2efe6",
   "#53565c",
   "#98968f",
   "#a9503a",

@@ -5,6 +5,8 @@ This is an isometric voxel map of Sherbrooke on a winter night.
 - The map covers 9.2 × 8.2 km, from the Carrefour to Bishop's University and Fleurimont.
 - Houses and ground steps use 0.5 m voxels, big buildings 1 m. Far views fall back to 2 m.
 
+**[Open the map](https://antoinemopa.github.io/sherbrooke-voxels/)** (each push to `main` updates it)
+
 ![Sherbrooke at night](docs/night.jpg)
 ![Homes by day](docs/homes.jpg)
 
@@ -61,6 +63,7 @@ We used photos as references only. The repo contains none.
 | Grandes-Fourches bridge | Amber curved lamps, white arches | EXP photos, 2025 |
 | Cycle bridge beside it | Red truss | EXP photos, 2025 |
 | City hall, cathedral | Amber, cool white | EXP photos, 2025; Commons photo, 2007 |
+| Christmas market, Marché de la Gare | Icicle lights on the eaves, lantern-lit shelters, garland arch, cut firs, coloured globes by the lake | Bonjour Québec event photos; open 14 Nov to 20 Dec 2026 |
 | Holiday lights | Wellington N/S, Alexandre, two bridges, big tree | City release, 13 Nov 2026 |
 
 ## What is estimated
@@ -68,6 +71,7 @@ We used photos as references only. The repo contains none.
 - The other walls are estimates: the building type picks brick or siding, and the shade comes from a building we did measure. Aerial photos rarely show brick.
 - Cars are invented. They follow real streets, one-way rules and speed limits, but no open traffic count covers the city.
 - Lit windows are estimates.
+- The photos show the market's globes, cut firs and arch, but not their exact spots.
 - On detailed buildings, sides that no photo shows repeat the visible façade.
 - Tree limbs are estimates, and so are trunk positions within a few metres. The lidar gives height and crown position.
 - We scaled the total height of the Monument aux Braves (9.3 m) from photos, using two measured lengths.

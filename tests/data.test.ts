@@ -48,3 +48,10 @@ test("King Street reads as road and the close-up ground stays within 1.5 m of th
   let far = 0; for (let i = 6 * size; i < 7 * size; i++) if (Math.abs(columns[i]! - 8) > 3) far++;
   assert.ok(far / size < 0.005, `${far} columns drift`);
 });
+
+test("the Christmas market is lit where OSM maps the Marché de la Gare", () => {
+  const bytes = gunzipSync(readFileSync("public/data/details.bin")), cells = new Uint16Array(bytes.buffer, bytes.byteOffset, bytes.byteLength / 2), [x, y] = projectLonLatToGrid(-71.89787, 45.39663), found = new Set<number>();
+  for (let o = 0; o < cells.length; o += LANDMARK_STRIDE) if (Math.hypot(cells[o]! / 8 - x, cells[o + 1]! / 8 - y) * meta.voxel < 130) found.add(cells[o + 4]! & 255);
+  for (const material of [Mat.Icicle, Mat.PanelLit, Mat.BowRed, Mat.Conifer, Mat.GlobeMagenta, Mat.GlobeCyan]) assert.ok(found.has(material), `material ${material} is missing`);
+  assert.equal(meta.stats.marketConifers, 2);
+});

@@ -22,6 +22,9 @@ const PALETTE: Record<number, Entry> = {
   [Mat.Festive]: { top: "#fff0c0", side: "#fff0c0", glow: ["#ffffff", 2.0] }, [Mat.RustedSteel]: { top: "#5a4338", side: "#4a342b" }, [Mat.FestiveTree]: { top: "#3f6a50", side: "#1f4530" }, [Mat.NeonOff]: { top: "#3a3d44", side: "#3a3d44" },
   [Mat.CarGlass]: { top: "#161c24", side: "#161c24" }, [Mat.Tyre]: { top: "#15161a", side: "#15161a" }, [Mat.Headlight]: { top: "#eef2f6", side: "#eef2f6", glow: ["#fff1d6", 2.4] }, [Mat.TailLight]: { top: "#8e1512", side: "#8e1512", glow: ["#ff1a10", 1.6] },
   [Mat.Granite]: { top: "#cfccc6", side: "#aaa69e" }, [Mat.GraniteDark]: { top: "#8b867d", side: "#7d786f" }, [Mat.Bronze]: { top: "#5d5145", side: "#43382e" },
+  [Mat.Icicle]: { top: "#f3f6fb", side: "#f3f6fb", glow: ["#f0e9dc", 0.8] }, [Mat.PanelLit]: { top: "#c9c7c0", side: "#c9c7c0", glow: ["#ff9a3c", 0.5] }, [Mat.PanelDark]: { top: "#2a2d33", side: "#2a2d33" }, [Mat.BowRed]: { top: "#c4161f", side: "#c4161f", glow: ["#ff1420", 0.12] },
+  [Mat.GlobeMagenta]: { top: "#e58bea", side: "#d873e0", glow: ["#e81cff", 1.7] }, [Mat.GlobeCyan]: { top: "#8fd0f2", side: "#78c0e8", glow: ["#24a8ff", 1.7] }, [Mat.GlobeTeal]: { top: "#8ee6dd", side: "#74d8ce", glow: ["#12e8cf", 1.5] },
+  [Mat.GlobeLime]: { top: "#dcef9a", side: "#cde37e", glow: ["#bfff3a", 1.4] }, [Mat.GlobeWhite]: { top: "#eef2fa", side: "#e2e8f4", glow: ["#d6e2ff", 1.4] },
   [EDGE_MATERIAL]: { top: "#3b3f4c", side: "#3b3f4c" },
 };
 
