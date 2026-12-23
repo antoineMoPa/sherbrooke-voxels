@@ -1,6 +1,6 @@
 :root { --ink: #eef3ff; --dim: #aab6d3; --panel: rgba(11, 17, 36, .82); --line: rgba(170, 190, 235, .22); --neon: #ff4a42; color-scheme: dark; font: 14px/1.45 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
-* { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; overflow: hidden; background: #060a18; color: var(--ink); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; overscroll-behavior: none; -webkit-text-size-adjust: 100%; height: 100%; overflow: hidden; background: #060a18; color: var(--ink); }
 #map, #snow { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 #map { cursor: grab; touch-action: none; outline: none; }
 #map:active { cursor: grabbing; }
@@ -36,10 +36,21 @@ dialog td { border-top: 1px solid var(--line); padding: 7px 10px 7px 0; vertical
 dialog td:first-child { font-weight: 600; width: 32%; }
 dialog a { color: #a9c6ff; }
 dialog form { text-align: right; margin-top: 12px; }
-@media (max-width: 720px) {
-  header { left: 14px; top: 10px; } header p { display: none; }
-  #places { left: 0; right: 0; top: 50px; max-width: none; flex-direction: row; overflow-x: auto; border-radius: 0; scrollbar-width: none; }
-  #places button { width: auto; white-space: nowrap; } #places button[aria-current="true"] small { display: none; }
-  #tools { bottom: 10px; padding: 4px; gap: 0; } .time { padding: 0 4px; gap: 5px; } input[type=range] { width: 74px; } button { padding: 7px; }
+/* Phones, upright or on their side: places become a swipeable strip, targets grow to 44 px, and everything keeps clear of notches. */
+@media (max-width: 720px), (max-height: 480px) {
+  button { min-width: 44px; min-height: 44px; padding: 8px 10px; }
+  button:hover { background: none; } button:active { background: rgba(150, 175, 230, .28); }
+  header { left: calc(14px + env(safe-area-inset-left)); top: calc(10px + env(safe-area-inset-top)); } header p { display: none; } h1 { font-size: 22px; }
+  #places { left: 0; right: 0; top: calc(44px + env(safe-area-inset-top)); max-width: none; flex-direction: row; align-items: stretch; gap: 6px; overflow-x: auto; overscroll-behavior-x: contain; scroll-padding: 12px; scrollbar-width: none; background: none; border-radius: 0; padding: 4px calc(12px + env(safe-area-inset-right)) 4px calc(12px + env(safe-area-inset-left)); }
+  #places button { flex: none; width: auto; white-space: nowrap; background: var(--panel); border-radius: 22px; padding: 8px 14px; }
+  #places button[aria-current="true"] { background: #2b3a66; } #places button[aria-current="true"] small { display: none; }
+  #tools { bottom: calc(10px + env(safe-area-inset-bottom)); max-width: calc(100% - 16px - env(safe-area-inset-left) - env(safe-area-inset-right)); padding: 2px 4px; gap: 0; border-radius: 12px; }
+  .time { padding: 0 6px; gap: 6px; min-height: 44px; flex: 0 1 auto; min-width: 0; } input[type=range] { width: 20vw; max-width: 130px; min-width: 40px; flex: 0 1 auto; height: 44px; } #compass { flex: none; }
+  dialog { padding: 0 16px 16px; max-height: 86dvh; } dialog h2 { padding-top: 16px; }
+  dialog table, dialog tbody, dialog tr, dialog td { display: block; width: auto; } dialog td:first-child { width: auto; padding: 10px 0 0; } dialog td + td { border: 0; padding: 2px 0 10px; }
+  dialog form { position: sticky; bottom: 0; margin: 0 -16px -16px; padding: 10px 16px 16px; background: #0d1429; } dialog form button { width: 100%; background: #2b3a66; }
 }
+@media (max-width: 420px) { #tools button { padding: 8px 6px; } .time { padding: 0 2px; gap: 3px; } input[type=range] { margin: 0; } #tools { padding: 2px; } .time span { display: none; } .time::before { content: "☀"; } .time::after { content: "☾"; } }
+@media (max-width: 360px) { #turn-left { display: none; } }
+@media (max-height: 480px) { header { display: none; } #places { top: env(safe-area-inset-top); } }
 @media (prefers-reduced-motion: reduce) { #loading { transition: none; } }

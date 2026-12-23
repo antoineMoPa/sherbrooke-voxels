@@ -2,8 +2,9 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Sherbrooke, l'hiver en voxels</title>
+<meta name="theme-color" content="#060a18" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="stylesheet" href="/src/ui/style.css" />
 </head>
@@ -11,7 +12,7 @@
 <canvas id="map" tabindex="0" aria-label="Carte isométrique de Sherbrooke. Flèches pour déplacer, plus et moins pour zoomer, Q et E pour tourner."></canvas>
 <canvas id="snow" aria-hidden="true"></canvas>
 <div id="labels"></div>
-<header><h1>Sherbrooke</h1><p>Sol à 2 m, maisons à 50 cm, d'après le lidar</p></header>
+<header><h1>Sherbrooke</h1><p>Maisons et relief à 50 cm, d'après le lidar</p></header>
 <nav id="places" aria-label="Lieux"></nav>
 <div id="tools">
   <label class="time"><span>Jour</span><input id="time" type="range" min="0" max="1" step="0.01" value="1" aria-label="Heure, du jour à la nuit" /><span>Nuit</span></label>

@@ -17,7 +17,7 @@ function sampleSurface(elevation: Elevation, [x, y]: Point): number {
 }
 
 /** Deck height along a bridge: lidar where it hit the deck, straight line between the banks where it did not. */
-function measureDeckProfile(line: Point[], elevation: Elevation): { readDeck: (t: number) => number; trussRise: number } {
+export function measureDeckProfile(line: Point[], elevation: Elevation): { readDeck: (t: number) => number; trussRise: number } {
   const length = measureLine(line), n = Math.max(4, Math.ceil(length));
   const readBank = (end: 0 | 1) => {
     const { point, tangent } = interpolateLine(line, end ? length : 0), sign = end ? 1 : -1;

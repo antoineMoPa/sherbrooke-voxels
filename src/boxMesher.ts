@@ -65,15 +65,24 @@ export class BoxMesher {
     return writer.finish();
   }
 
-  /** `isSimple` draws far trees with fewer limbs. */
-  meshTrees(chunkX: number, chunkY: number, isSimple: boolean): BoxBuffers {
+  /** Full limbs up close, fewer at `detail` 1, two boxes per tree at 2. */
+  meshTrees(chunkX: number, chunkY: number, detail: 0 | 1 | 2): BoxBuffers {
     const writer = new BoxWriter();
     for (const o of this.treesByChunk.get(`${chunkX}:${chunkY}`) ?? []) {
-      const [x, y, rise, crown] = this.trees.subarray(o, o + TREE_STRIDE) as unknown as [number, number, number, number], z = ((rise & 255) * VOXEL) / TREE_CELL, height = Math.max(4, rise >> 8), radius = Math.max(2, crown & 255);
-      if (crown & 256) growConifer(writer, x, y, z, height, radius); else growBareTree(writer, x, y, z, height, radius, isSimple);
+      const [x, y, z, tall, crown] = this.trees.subarray(o, o + TREE_STRIDE) as unknown as [number, number, number, number, number], height = Math.max(4, tall), radius = Math.max(2, crown & 255);
+      if (detail === 2) sketchTree(writer, x, y, z, height, radius, (crown & 256) > 0);
+      else if (crown & 256) growConifer(writer, x, y, z, height, radius); else growBareTree(writer, x, y, z, height, radius, detail === 1);
     }
     return writer.finish();
   }
+}
+
+/** Far view of a tree: a trunk with one crossing limb, or a two-tier cone. */
+function sketchTree(writer: BoxWriter, x: number, y: number, z: number, height: number, radius: number, isConifer: boolean): void {
+  if (isConifer) { for (const [size, from, to] of [[0.75, 0.12, 0.55], [0.35, 0.55, 1]] as const) { const r = Math.max(1, Math.round(radius * size)); writer.addBox(Math.max(0, x - r), Math.max(0, y - r), z + Math.round(height * from), 2 * r + 1, 2 * r + 1, Math.max(1, Math.round(height * (to - from))), Mat.Conifer, 0); } return; }
+  const r = Math.max(1, Math.round(radius * 0.6)), isAlongX = (x + y) % 2 === 0;
+  writer.addBox(x, y, z, 1, 1, height, Mat.Bark, 0);
+  writer.addBox(Math.max(0, isAlongX ? x - r : x), Math.max(0, isAlongX ? y : y - r), z + Math.round(height * 0.6), isAlongX ? 2 * r + 1 : 1, isAlongX ? 1 : 2 * r + 1, Math.max(1, Math.round(height * 0.2)), Mat.Twig, 0);
 }
 
 /** Stacks shrinking square tiers around a short trunk. */
@@ -83,17 +92,24 @@ function growConifer(writer: BoxWriter, x: number, y: number, z: number, height:
   for (let t = 0; t < tiers; t++) { const r = Math.max(0, Math.round(radius * (1 - t / tiers))), from = Math.round(skirt + t * tall), to = Math.round(skirt + (t + 1) * tall); writer.addBox(Math.max(0, x - r), Math.max(0, y - r), z + from, 2 * r + 1, 2 * r + 1, Math.max(1, to - from), Mat.Conifer, 0); }
 }
 
-/** Draws a trunk with limbs that rise as they spread. Position, height and spread are measured; the limbs are not. */
+/** Draws a trunk with limbs that step outward and up, always touching. Position, height and spread are measured; the limbs are not. */
 function growBareTree(writer: BoxWriter, x: number, y: number, z: number, height: number, radius: number, isSimple: boolean): void {
   const random = (k: number) => { const v = Math.sin(x * 12.9898 + y * 78.233 + k * 37.719) * 43758.5453; return v - Math.floor(v); };
-  writer.addBox(x, y, z, 1, 1, Math.max(3, Math.round(height * 0.85)), Mat.Bark, 0);
-  const limbs = isSimple ? 4 : Math.min(9, 4 + Math.round(radius / 2)), turn = random(0) * 6.283;
+  const box = (x0: number, y0: number, x1: number, y1: number, rise: number, material: number, h: number) => { const px = Math.min(x0, x1), py = Math.min(y0, y1); if (px >= 0 && py >= 0) writer.addBox(px, py, z + rise, Math.abs(x1 - x0) + 1, Math.abs(y1 - y0) + 1, h, material, 0); };
+  const trunk = Math.max(3, Math.round(height * 0.85)); writer.addBox(x, y, Math.max(0, z - 1), 1, 1, trunk + 1, Mat.Bark, 0);
+  const limbs = isSimple ? 4 : Math.min(8, 4 + Math.round(radius / 3)), turn = Math.floor(random(0) * 4);
   for (let k = 0; k < limbs; k++) {
-    const angle = turn + k * 2.4, start = height * (0.32 + (0.45 * k) / limbs), reach = radius * (1 - (0.55 * k) / limbs) * (0.8 + 0.35 * random(k + 1)), climb = Math.min(height - start, reach * (0.9 + 0.7 * random(k + 20)));
-    for (const [from, to] of isSimple ? [[0.3, 0.8]] as const : [[0.15, 0.55], [0.55, 1]] as const) {
-      const u = Math.round(Math.cos(angle) * reach * to), v = Math.round(Math.sin(angle) * reach * to), low = Math.round(start + climb * from), high = Math.max(low + 1, Math.round(start + climb * to)), px = x + u, py = y + v;
-      if (px >= 0 && py >= 0) writer.addBox(px, py, z + low, 1, 1, high - low, Mat.Twig, 0);
-    }
+    const side = (turn + k * (limbs > 4 && k > 3 ? 3 : 1)) % 4, dx = [1, 0, -1, 0][side]!, dy = [0, 1, 0, -1][side]!, rank = k / limbs;
+    const start = Math.min(trunk - 1, Math.round(height * (0.34 + 0.46 * rank) + random(k + 40) * 1.5)), reach = Math.max(1, Math.round(radius * (0.95 - 0.5 * rank) * (0.75 + 0.35 * random(k + 1)))), near = Math.max(1, Math.round(reach * 0.55));
+    const lift = Math.max(1, Math.round(reach * (0.45 + 0.4 * random(k + 20)))), rise = Math.max(1, Math.min(Math.round(height) - start - lift, lift + 1));
+    const ex = x + dx * near, ey = y + dy * near;
+    box(x + dx, y + dy, ex, ey, start, Mat.Bark, 1);                                   // out from the trunk
+    box(ex, ey, ex, ey, start + 1, Mat.Twig, isSimple ? lift + rise : lift);           // up
+    if (isSimple) continue;
+    const bend = random(k + 60) < 0.5 ? 1 : -1, far = Math.max(1, reach - near);
+    box(ex + dx, ey + dy, ex + dx * far, ey + dy * far, start + lift, Mat.Twig, 1);    // out again
+    box(ex + dx * far, ey + dy * far, ex + dx * far, ey + dy * far, start + lift + 1, Mat.Twig, rise);
+    box(ex + dy * bend, ey + dx * bend, ex + dy * bend * 2, ey + dx * bend * 2, start + lift, Mat.Twig, 1);   // a side twig
   }
 }
 

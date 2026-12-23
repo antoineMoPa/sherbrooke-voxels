@@ -3,20 +3,23 @@
 This is an isometric voxel map of Sherbrooke on a winter night.
 
 - The map covers 9.2 × 8.2 km, from the Carrefour to Bishop's University and Fleurimont.
-- The ground uses 2 m voxels, houses 0.5 m, big buildings 1 m.
+- Houses and ground steps use 0.5 m voxels, big buildings 1 m. Far views fall back to 2 m.
 
 ![Sherbrooke at night](docs/night.jpg)
-![Homes in Fleurimont, by day](docs/homes.jpg)
+![Homes by day](docs/homes.jpg)
+
+Git LFS stores the voxel files: run `git lfs install` once before you clone.
 
 ```
 npm install
 npm run dev          # http://localhost:5187
 npm test             # mesher + checks against real-world facts
-npm run data:fetch   # re-download raw data (~500 MB, git-ignored)
-npm run data:build   # raw data -> public/data (29 MB, about 90 s)
+npm run data:fetch   # re-download raw data (~750 MB, git-ignored)
+npm run data:colours # aerial photos -> data/colours.json.gz (about 5 min)
+npm run data:build   # raw data -> public/data (34 MB, about 90 s)
 ```
 
-Drag to pan, scroll to zoom, `Q`/`E` to rotate. Deep links: `?place=croix&time=0.5&zoom=10&quarter=1`.
+Drag to pan, scroll to zoom, `Q`/`E` to rotate. On a phone, drag and pinch. Deep links: `?place=croix&time=0.5&zoom=10&quarter=1`.
 
 ## What comes from data
 
@@ -37,7 +40,9 @@ Drag to pan, scroll to zoom, `Q`/`E` to rotate. Deep links: `?place=croix&time=0
 | Direction | Turns each building's voxel grid to its own walls. Houses under 700 m² then follow their street if the two differ by less than 7° |
 | Roof | Fits a flat, gable or hip roof to the lidar and ignores branches above it. Big buildings keep their measured levels |
 | Hidden roofs | Uses the roll's floor count where trees cover the whole roof (780 houses) |
+| Pavement | Stores the distance to each mapped road, driveway, path and parking edge, so the viewer draws straight kerbs |
 | Trees | Finds one tree per lidar peak. Bare trees get a trunk and limbs, so houses stay visible |
+| Colours | Reads each roof off the 2023 aerial photos, and 4,653 house walls that catch the midday sun. Large buildings keep the colour of their type |
 | 54 detailed buildings | Sonnet agents read photos and wrote colours, windows and features to `data/heroes`; the lidar keeps control of the shape |
 
 - We budgeted 60 detailed buildings. Agents examined 89 and rejected 35, because no photo showed them clearly.
@@ -60,7 +65,9 @@ We used photos as references only. The repo contains none.
 
 ## What is estimated
 
-- Wall colours follow the building type (except on the 54 detailed buildings). Lit windows are estimates too.
+- The other walls are estimates: the building type picks brick or siding, and the shade comes from a building we did measure. Aerial photos rarely show brick.
+- Cars are invented. They follow real streets, one-way rules and speed limits, but no open traffic count covers the city.
+- Lit windows are estimates.
 - On detailed buildings, sides that no photo shows repeat the visible façade.
 - Tree limbs are estimates, and so are trunk positions within a few metres. The lidar gives height and crown position.
 - We scaled the total height of the Monument aux Braves (9.3 m) from photos, using two measured lengths.

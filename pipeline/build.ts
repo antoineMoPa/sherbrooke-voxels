@@ -1,7 +1,7 @@
 /** Turns the raw lidar, OSM and Sentinel-2 windows into the compact voxel files served to the viewer. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
-import { HERO_CELL, HERO_STRIDE, TREE_CELL, type MapMeta, type Place } from "../src/shared/format";
+import { FINE_BIAS, FINE_STEP, HERO_CELL, HERO_STRIDE, TREE_CELL, type MapMeta, type Place } from "../src/shared/format";
 import { Mat } from "../src/shared/materials";
 import { alignFootprints } from "./alignFootprints";
 import { buildBridges } from "./bridges";
@@ -9,6 +9,7 @@ import { COLUMNS_X, COLUMNS_Y, ORIGIN_X, ORIGIN_Y, projectLonLatToGrid, VOXEL } 
 import { buildBellevueCross, buildMenasenCross } from "./crosses";
 import { buildDams } from "./dams";
 import { buildCenotaph } from "./cenotaph";
+import { measurePavementEdges } from "./edges";
 import { encodeFrame, encodeShapes } from "./buildingShapes";
 import { loadHeroSpecs, voxeliseTurnedHero } from "./heroes/voxeliseHeroes";
 import { FINE_CELL, LandmarkWriter, listPaints } from "./landmarkWriter";
@@ -16,6 +17,7 @@ import { AMBER, COOL_WHITE, LightMap } from "./lights";
 import { findFeature, loadFeatures } from "./osm";
 import { createGridSampler, loadRaster } from "./raster";
 import { fillPolygon } from "./rasterize";
+import { encodeRoadNetwork } from "./roadNetwork";
 import { castSunShadows, computeSunPosition, estimateSkyOpenness } from "./shade";
 import { buildStreetLamps, buildMasts, hangFestiveLights } from "./streetlife";
 import { buildSurface } from "./surface";
@@ -27,8 +29,14 @@ const features = loadFeatures(), elevation = sampleElevation(), dsm = createGrid
 const alignment = alignFootprints(features, dsm);
 const specs = loadHeroSpecs();
 const quantise = (metres: number) => Math.min(255, Math.max(1, Math.round((metres - BASE) / VOXEL)));
-const { columns, water, shapes, trees, stats } = buildSurface(features, elevation, sampleWinterScene(), new Set(specs.keys()), dsm, (metres) => BASE + quantise(metres) * VOXEL);
+const { columns, water, shapes, trees, stats } = buildSurface(features, elevation, sampleWinterScene(), new Set(specs.keys()), dsm, (metres) => BASE + Math.floor((metres - BASE) / FINE_STEP) * FINE_STEP);
 const ground = Uint8Array.from(columns.ground, quantise);
+// The close-up ground moves in 0.5 m steps. A light blur keeps lidar noise from speckling it.
+const fineGround = Uint8Array.from(columns.ground, (metres, i) => {
+  if (water[i]) return FINE_BIAS;   // still water stays level: lidar noise would ripple it
+  const smooth = i > COLUMNS_X && i < columns.ground.length - COLUMNS_X - 1 ? metres * 0.4 + (columns.ground[i - 1]! + columns.ground[i + 1]! + columns.ground[i - COLUMNS_X]! + columns.ground[i + COLUMNS_X]!) * 0.15 : metres;
+  return Math.min(2 * FINE_BIAS, Math.max(0, Math.round((smooth - BASE) / FINE_STEP) - ground[i]! * (VOXEL / FINE_STEP) + FINE_BIAS));
+});
 const top = Uint8Array.from(columns.top, (metres, i) => (columns.objectMat[i] ? Math.max(ground[i]! + 1, quantise(metres)) : ground[i]!));
 
 const anchor = Uint8Array.from(columns.base, (metres) => (metres ? quantise(metres) : 0));
@@ -36,7 +44,8 @@ const anchor = Uint8Array.from(columns.base, (metres) => (metres ? quantise(metr
 const writer = new LandmarkWriter(BASE), lights = new LightMap();
 stats.bridges = buildBridges(features, elevation, writer, lights);
 const dams = buildDams(features, elevation, water, writer, lights);
-Object.assign(stats, buildStreetLamps(features, elevation, writer, lights));
+const streetLamps = buildStreetLamps(features, elevation, BASE, lights), edges = measurePavementEdges(features);
+Object.assign(stats, streetLamps.stats);
 stats.masts = buildMasts(features, elevation, writer);
 const tree = hangFestiveLights(features, elevation, writer, lights);
 const [crossX, crossY] = buildBellevueCross(elevation, writer), [menasenX, menasenY] = buildMenasenCross(features, elevation, writer);
@@ -80,13 +89,19 @@ const save = (name: string, ...planes: Uint8Array[]) => { const file = gzipSync(
 save("shade", castSunShadows(top, sun), estimateSkyOpenness(top).map((v) => Math.min(255, v + 4) & 0xf8));
 // Hero buildings cast shade like the others, then leave the height field: landmarks.bin draws them at 1 m.
 for (const f of heroes) fillPolygon(f.lines, (i) => { top[i] = ground[i]!; columns.objectMat[i] = 0; columns.groundMat[i] = Mat.Snow; });
-save("columns", ground, top, columns.groundMat, columns.objectMat, columns.storey, anchor);
+save("columns", ground, top, columns.groundMat, columns.objectMat, columns.storey, anchor, fineGround);
+save("edges", edges.road, edges.parking, edges.path);
+const roads = encodeRoadNetwork(features, elevation, BASE);
+console.log("roads", roads.stretches, "stretches", roads.kilometres, "km");
+save("roads", new Uint8Array(roads.data.buffer));
+save("lamps", new Uint8Array(streetLamps.lamps.buffer));
 save("light", lights.encode());
 save("landmarks", new Uint8Array(landmarks.data.buffer));
 save("heroes", new Uint8Array(heroRuns.buffer));
 save("frames", new Uint8Array(packed.frames.buffer));
+save("colours", packed.colours);
 save("shapes", new Uint8Array(packed.sizes.buffer), packed.cells);
-save("trees", new Uint8Array(encodeTrees(trees, quantise).buffer));
+save("trees", new Uint8Array(encodeTrees(trees, BASE).buffer));
 save("details", new Uint8Array(details.data.buffer));
 writeFileSync(`${OUT}/meta.json`, JSON.stringify(meta, null, 1));
 console.log(alignment, stats, dams, "sun", sun, "tree", tree, "landmark runs", landmarks.count);

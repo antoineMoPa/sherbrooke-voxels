@@ -20,6 +20,7 @@ const PALETTE: Record<number, Entry> = {
   [Mat.TrussRed]: { top: "#b3343b", side: "#b3343b", glow: ["#ff1c38", 2.0] }, [Mat.TrussBlue]: { top: "#3f6fa8", side: "#3f6fa8", glow: ["#2487ff", 2.0] },
   [Mat.Steel]: { top: "#7a808a", side: "#4f545d" }, [Mat.DeckConcrete]: { top: "#c3c6cb", side: "#8f9195" }, [Mat.DeckRoad]: { top: "#666a74", side: "#7d7f85" }, [Mat.DeckWood]: { top: "#cfd4dc", side: "#7d6550" },
   [Mat.Festive]: { top: "#fff0c0", side: "#fff0c0", glow: ["#ffffff", 2.0] }, [Mat.RustedSteel]: { top: "#5a4338", side: "#4a342b" }, [Mat.FestiveTree]: { top: "#3f6a50", side: "#1f4530" }, [Mat.NeonOff]: { top: "#3a3d44", side: "#3a3d44" },
+  [Mat.CarGlass]: { top: "#161c24", side: "#161c24" }, [Mat.Tyre]: { top: "#15161a", side: "#15161a" }, [Mat.Headlight]: { top: "#eef2f6", side: "#eef2f6", glow: ["#fff1d6", 2.4] }, [Mat.TailLight]: { top: "#8e1512", side: "#8e1512", glow: ["#ff1a10", 1.6] },
   [Mat.Granite]: { top: "#cfccc6", side: "#aaa69e" }, [Mat.GraniteDark]: { top: "#8b867d", side: "#7d786f" }, [Mat.Bronze]: { top: "#5d5145", side: "#43382e" },
   [EDGE_MATERIAL]: { top: "#3b3f4c", side: "#3b3f4c" },
 };

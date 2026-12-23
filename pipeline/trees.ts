@@ -1,12 +1,12 @@
 import { TREE_CELL } from "../src/shared/format";
-import { Mat } from "../src/shared/materials";
+import { isTreeMaterial, Mat } from "../src/shared/materials";
 import { COLUMNS_X, COLUMNS_Y, VOXEL } from "./config";
 
 /** Position in grid columns, sizes in metres. */
 export interface Tree { x: number; y: number; ground: number; height: number; radius: number; isConifer: boolean }
 
 /** Share of a crown radius kept in the far view: bare winter crowns let the snow and the houses show. */
-const BARE_CORE = 0.55;
+const BARE_CORE = 0.55, CONIFER_CORE = 0.8;
 const HARD_GROUND = new Set<number>([Mat.Road, Mat.Parking, Mat.Rail, Mat.Water, Mat.Ice]);
 
 function hashCell(i: number): number { let h = Math.imul(i ^ 0x9e3779b9, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; }
@@ -39,19 +39,19 @@ export function findTrees(objectMat: Uint8Array, top: Float32Array, ground: Floa
   return trees;
 }
 
-/** Clears bare canopy from the height field except around each crown's middle. */
-export function thinBareCanopy(trees: Tree[], objectMat: Uint8Array, top: Float32Array, ground: Float32Array): number {
+/** Clears canopy from the far view's height field except around each crown's middle. */
+export function thinCanopy(trees: Tree[], objectMat: Uint8Array, top: Float32Array, ground: Float32Array): number {
   const keep = new Uint8Array(objectMat.length); let cleared = 0;
-  for (const t of trees) if (!t.isConifer) {
-    const r = Math.max(0.75, (t.radius * BARE_CORE) / VOXEL);
+  for (const t of trees) {
+    const r = Math.max(0.75, (t.radius * (t.isConifer ? CONIFER_CORE : BARE_CORE)) / VOXEL);
     for (let y = Math.floor(t.y - r); y <= t.y + r; y++) for (let x = Math.floor(t.x - r); x <= t.x + r; x++) if (Math.hypot(x + 0.5 - t.x, y + 0.5 - t.y) <= r && x >= 0 && y >= 0 && x < COLUMNS_X && y < COLUMNS_Y) keep[y * COLUMNS_X + x] = 1;
   }
-  for (let i = 0; i < objectMat.length; i++) if (objectMat[i] === Mat.Deciduous && !keep[i]) { objectMat[i] = 0; top[i] = ground[i]!; cleared++; }
+  for (let i = 0; i < objectMat.length; i++) if (isTreeMaterial(objectMat[i]!) && !keep[i]) { objectMat[i] = 0; top[i] = ground[i]!; cleared++; }
   return cleared;
 }
 
-/** Four uint16 per tree: x, y (tree cells), drawn ground (voxels) | height << 8 (cells), radius (cells) | conifer << 8. */
-export function encodeTrees(trees: Tree[], quantise: (metres: number) => number): Uint16Array {
+/** Packs trees as described by TREE_STRIDE. */
+export function encodeTrees(trees: Tree[], baseElevation: number): Uint16Array {
   const scale = VOXEL / TREE_CELL;
-  return Uint16Array.from(trees.flatMap((t) => [Math.floor(t.x * scale), Math.floor(t.y * scale), quantise(t.ground) | (Math.min(255, Math.round(t.height / TREE_CELL)) << 8), Math.round(t.radius / TREE_CELL) | (t.isConifer ? 256 : 0)]));
+  return Uint16Array.from(trees.flatMap((t) => [Math.floor(t.x * scale), Math.floor(t.y * scale), Math.max(0, Math.round((t.ground - baseElevation) / TREE_CELL)), Math.round(t.height / TREE_CELL), Math.round(t.radius / TREE_CELL) | (t.isConifer ? 256 : 0)]));
 }

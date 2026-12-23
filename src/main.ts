@@ -48,8 +48,9 @@ async function startMap(): Promise<void> {
   const iso = new IsoCamera({ x: startX, y: startY, z: world.readGroundHeight(startX, startY), zoom: read("zoom", Math.max(0.45, 0.76 * innerHeight / 900 * (innerWidth < 720 ? 0.62 : 1))), quarter: read("quarter", 0) }, { x: columnsX, y: columnsY });
   const { composer, bloom } = createComposer(renderer, world.scene, iso.camera), updateLabels = createLabels(places);
 
+  let sharpest = 2;
   const resize = () => {
-    const ratio = Math.min(devicePixelRatio, 2);
+    const ratio = Math.min(devicePixelRatio, sharpest);
     renderer.setPixelRatio(ratio); renderer.setSize(innerWidth, innerHeight, false); composer.setPixelRatio(ratio); composer.setSize(innerWidth, innerHeight);
     iso.resize(innerWidth, innerHeight); snowfall.resize(innerWidth, innerHeight);
   };
@@ -66,23 +67,24 @@ async function startMap(): Promise<void> {
   for (const place of places) {
     const button = document.createElement("button"), note = document.createElement("small");
     button.dataset.place = place.id; button.append(place.name, note); note.textContent = place.note;
-    button.onclick = () => { iso.flyTo(place); find("places").querySelectorAll("button").forEach((b) => b.setAttribute("aria-current", String(b === button))); };
+    button.onclick = () => { iso.flyTo(place); find("places").querySelectorAll("button").forEach((b) => b.setAttribute("aria-current", String(b === button))); button.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); };
     find("places").append(button);
   }
   const start = places.find((p) => p.id === query.get("place"));
   if (start) { iso.flyTo({ ...start, zoom: read("zoom", start.zoom) }); iso.jump(); }
 
   const needle = find("compass").querySelector("i")!, letter = find("compass").querySelector("b")!;
-  let last = performance.now(), frames = 0; const frameTimes: number[] = [];
+  const isTouch = matchMedia("(pointer: coarse)").matches; let last = performance.now(), frames = 0; const frameTimes: number[] = [];
   const renderFrame = (now: number) => {
     const delta = Math.min(0.1, (now - last) / 1000); frameTimes.push(now - last); if (frameTimes.length > 60) frameTimes.shift(); last = now;
+    if (isTouch && sharpest > 1.25 && frameTimes.length === 60 && world.isSettled() && frameTimes.reduce((a, b) => a + b, 0) / 60 > 30) { sharpest -= 0.375; frameTimes.length = 0; resize(); }   // slower phones trade sharpness for smooth panning
     iso.update(delta); world.updateDetail(iso.camera, iso.zoom * renderer.getPixelRatio()); world.animate(now / 1000, iso.camera);
     composer.render(delta); snowfall.draw(delta, now / 1000); updateLabels(iso);
     needle.style.transform = `rotate(${-iso.bearing}deg)`; letter.style.transform = `rotate(${iso.bearing}deg)`;
     if (++frames > 3 && world.isSettled()) find("loading").classList.add("done");
   };
   renderer.setAnimationLoop(renderFrame);
-  Object.assign(window, { voxelMap: { isSettled: () => frames > 5 && world.isSettled(), countVisibleFaces: () => world.countVisibleFaces(), readFrameMs: () => frameTimes.reduce((a, b) => a + b, 0) / frameTimes.length, iso } });
+  Object.assign(window, { voxelMap: { isSettled: () => frames > 5 && world.isSettled(), countVisibleFaces: () => world.countVisibleFaces(), readFrameMs: () => frameTimes.reduce((a, b) => a + b, 0) / Math.max(1, frameTimes.length), iso, cars: world.traffic.simulation.cars } });
 }
 
 startMap().catch((error: unknown) => { console.error(error); find("loading").textContent = `La carte n'a pas pu charger : ${error instanceof Error ? error.message : String(error)}`; });

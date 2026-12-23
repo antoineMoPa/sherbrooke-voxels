@@ -20,6 +20,14 @@ export const LANDMARK_CELL = 1, DETAIL_CELL = 0.25;
 export const FRAME_STRIDE = 8;
 /** Hero runs are landmark runs plus their frame row. */
 export const HERO_STRIDE = 7, HERO_CELL = 1;
-/** One tree = 4 uint16: x, y (tree cells), ground (voxels) | height << 8 (cells), radius (cells) | conifer << 8. */
-export const TREE_STRIDE = 4, TREE_CELL = 0.5;
+/** One tree = 5 uint16: x, y, ground, height (all in tree cells), radius (cells) | conifer << 8. */
+export const TREE_STRIDE = 5, TREE_CELL = 0.5;
+/** One lamp = 4 uint16: x, y, ground (lamp cells), height (m) | cool white << 8. */
+export const LAMP_STRIDE = 4, LAMP_CELL = 0.25;
+/** Height step of the close-up ground, in metres. columns.bin stores it as a correction to the 2 m ground, plus FINE_BIAS. */
+export const FINE_STEP = 0.5, FINE_BIAS = 8;
+/** Pavement edges: 128 is the edge itself, 255 is this many metres inside, 0 the same outside. */
+export const EDGE_REACH = 3;
+/** Position step of roads.bin, in metres. */
+export const ROAD_CELL = 0.25;
 export const LIGHT_DIVISOR = 2;

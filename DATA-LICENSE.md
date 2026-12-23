@@ -12,4 +12,4 @@ Keep these credits when you share the voxel files in `public/data` or `data/roll
 ## Photos
 
 - The repo contains no photo or aerial image.
-- Agents looked at Panoramax photos (CC BY-SA 4.0), GéoMont 2023 orthophotos (CC BY 4.0) and Wikimedia Commons photos. They wrote down colours, window layouts and shapes in `data/heroes`.
+- Agents looked at Panoramax photos (CC BY-SA 4.0), GéoMont 2023 orthophotos (CC BY 4.0) and Wikimedia Commons photos. They wrote down colours, window layouts and shapes in `data/heroes`. `data/colours.json.gz` holds roof and wall colours measured on the same GéoMont orthophotos.

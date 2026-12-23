@@ -1,11 +1,11 @@
-import { LANDMARK_STRIDE } from "./shared/format";
+import { FINE_BIAS, FINE_STEP, LAMP_CELL, LAMP_STRIDE, LANDMARK_STRIDE } from "./shared/format";
 import { isTreeMaterial, Mat } from "./shared/materials";
 
 export const CHUNK = 256;
 export const EDGE_MATERIAL = 90;
 export const Face = { Top: 0, East: 1, West: 2, South: 3, North: 4 } as const;
 
-export interface ColumnField { width: number; height: number; ground: Uint8Array; top: Uint8Array; groundMat: Uint8Array; objectMat: Uint8Array; storey: Uint8Array; anchor: Uint8Array }
+export interface ColumnField { width: number; height: number; /** Heights in voxels, or in FINE_STEP units when `isFine`. */ ground: Uint8Array | Uint16Array; top: Uint8Array | Uint16Array; isFine?: boolean; groundMat: Uint8Array; objectMat: Uint8Array; storey: Uint8Array; anchor: Uint8Array }
 /**
  * One instance per visible face.
  * Terrain: position (x, y, z | windowAnchor << 8, run), look (material, face, occlusion, touchesGround | storeyDecimetres << 1).
@@ -39,6 +39,13 @@ export function clearObjects(field: ColumnField, isCleared: (material: number) =
   return { ...field, top, objectMat };
 }
 
+/** Rebuilds the 0.5 m ground of the close-up view. It holds no building, so it needs no windows. */
+export function refineField(field: ColumnField, correction: Uint8Array): ColumnField {
+  const steps = 2 / FINE_STEP, size = field.ground.length, ground = new Uint16Array(size), top = new Uint16Array(size);
+  for (let i = 0; i < size; i++) { ground[i] = Math.max(0, field.ground[i]! * steps + correction[i]! - FINE_BIAS); top[i] = field.objectMat[i] ? Math.max(ground[i]! + 1, field.top[i]! * steps) : ground[i]!; }
+  return { ...field, ground, top, storey: new Uint8Array(size), anchor: new Uint8Array(size), isFine: true };
+}
+
 /** Merges `factor`² columns into one: buildings win when they cover half the block, trees a quarter, materials go by majority. */
 export function downsampleField(field: ColumnField, factor: number): ColumnField {
   if (factor === 1) return field;
@@ -60,7 +67,9 @@ export function downsampleField(field: ColumnField, factor: number): ColumnField
     const isObject = objects * (isTreeMaterial(bestObject) ? 4 : 2) >= area && objects > 0;
     out.objectMat[o] = isObject ? bestObject : 0;
     if (isObject && bestObject >= 30) { out.storey[o] = storey; out.anchor[o] = anchor; }
-    out.top[o] = isObject ? Math.max(out.ground[o]! + 1, Math.round(top / objects)) : out.ground[o]!;
+    // Far trees spread their volume over the whole block, so woods do not bulk up when the view zooms out.
+    const share = isTreeMaterial(bestObject) ? objects / area : 1, mean = isObject ? top / objects : 0;
+    out.top[o] = isObject ? Math.max(out.ground[o]! + 1, Math.round(out.ground[o]! + (mean - out.ground[o]!) * share)) : out.ground[o]!;
   }
   return out;
 }
@@ -70,11 +79,11 @@ const NEIGHBOURS = [[Face.East, 1, 0], [Face.West, -1, 0], [Face.South, 0, 1], [
 /** Emits only visible faces of one chunk. Vertical runs of one material become a single face. */
 export function meshChunk(field: ColumnField, chunkX: number, chunkY: number, factor: number): FaceBuffers {
   const writer = new FaceWriter(), span = CHUNK / factor, { width, height, top, ground, groundMat, objectMat, storey, anchor } = field;
-  const read = (x: number, y: number) => (x < 0 || y < 0 || x >= width || y >= height ? 0 : top[y * width + x]!);
+  const read = (x: number, y: number) => (x < 0 || y < 0 || x >= width || y >= height ? 0 : top[y * width + x]!), shy = field.isFine ? 1 : 0;   // half-metre steps cast no corner shade
   for (let y = chunkY * span; y < Math.min(height, (chunkY + 1) * span); y++) for (let x = chunkX * span; x < Math.min(width, (chunkX + 1) * span); x++) {
     const i = y * width + x, h = top[i]!, g = ground[i]!, object = objectMat[i]!, floor = groundMat[i]!;
-    const n = +(read(x, y - 1) > h), s = +(read(x, y + 1) > h), w = +(read(x - 1, y) > h), e = +(read(x + 1, y) > h);
-    const corner = (a: number, b: number, dx: number, dy: number) => (a && b ? 3 : a + b + +(read(x + dx, y + dy) > h));
+    const n = +(read(x, y - 1) > h + shy), s = +(read(x, y + 1) > h + shy), w = +(read(x - 1, y) > h + shy), e = +(read(x + 1, y) > h + shy);
+    const corner = (a: number, b: number, dx: number, dy: number) => (a && b ? 3 : a + b + +(read(x + dx, y + dy) > h + shy));
     const occlusion = corner(w, n, -1, -1) | (corner(e, n, 1, -1) << 2) | (corner(w, s, -1, 1) << 4) | (corner(e, s, 1, 1) << 6);
     writer.addFace(x * factor, y * factor, h, 0, object || floor, Face.Top, occlusion, 0);
     for (const [face, dx, dy] of NEIGHBOURS) {
@@ -96,4 +105,16 @@ export function meshLandmarks(runs: Uint16Array): FaceBuffers {
     for (const [face] of NEIGHBOURS) if (faces & (1 << face)) writer.addFace(x, y, z, h, material, face, low, high);
   }
   return writer.finish();
+}
+
+/** Expands lamps into runs: slim posts for close views, 1 m posts that still show from afar. */
+export function buildLampRuns(lamps: Uint16Array, isSlim: boolean): Uint16Array {
+  const runs: number[] = [], scale = 1 / LAMP_CELL;
+  for (let o = 0; o < lamps.length; o += LAMP_STRIDE) {
+    const x = lamps[o]!, y = lamps[o + 1]!, ground = lamps[o + 2]!, height = lamps[o + 3]! & 255, head = lamps[o + 3]! >> 8 ? Mat.NeonWhite : Mat.LampAmber;
+    if (!isSlim) { const u = Math.floor(x / scale), v = Math.floor(y / scale), z = Math.round(ground / scale); runs.push(u, v, z, height, Mat.Steel, 0, u, v, z + height, 1, head, 0); continue; }
+    runs.push(x, y, Math.max(0, ground - 4), height * scale + 4, Mat.Steel, 0);
+    for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) if (x + a >= 0 && y + b >= 0) runs.push(x + a, y + b, ground + height * scale, 2, head, 0);
+  }
+  return Uint16Array.from(runs);
 }

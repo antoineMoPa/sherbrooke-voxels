@@ -40,14 +40,14 @@ export function fitRoof(raw: Float32Array, mask: Uint8Array, width: number, cell
   return { form, error, eave, heights: raw.map((_, i) => (mask[i] ? eave + rise * (profile ? profile[i]! : 0) : NaN)) };
 }
 
-/** Smooths measured heights with a 3×3 median, for big or irregular roofs. */
-export function smoothRoof(raw: Float32Array, mask: Uint8Array, width: number): Float32Array {
+/** Smooths measured heights with a median over `radius` cells, for big or irregular roofs. */
+export function smoothRoof(raw: Float32Array, mask: Uint8Array, width: number, radius = 1): Float32Array {
   const inset = measureInset(mask, width), depth = raw.length / width;
   return raw.map((_, i) => {
     if (!mask[i]) return NaN;
     const x = i % width, y = Math.floor(i / width), near: number[] = [];
     // The outline cells copy their inner neighbours.
-    for (let reach = 1; reach <= 2 && near.length < 3; reach++) { near.length = 0; for (let b = -reach; b <= reach; b++) for (let a = -reach; a <= reach; a++) { const u = x + a, v = y + b, j = v * width + u; if (u >= 0 && v >= 0 && u < width && v < depth && mask[j] && (inset[j]! > 1.5 || inset[i]! > 2)) near.push(raw[j]!); } }
+    for (let reach = radius; reach <= radius + 1 && near.length < 3; reach++) { near.length = 0; for (let b = -reach; b <= reach; b++) for (let a = -reach; a <= reach; a++) { const u = x + a, v = y + b, j = v * width + u; if (u >= 0 && v >= 0 && u < width && v < depth && mask[j] && (inset[j]! > 1.5 || inset[i]! > 2)) near.push(raw[j]!); } }
     if (!near.length) return raw[i]!;
     near.sort((a, b) => a - b); return near[near.length >> 1]!;
   });

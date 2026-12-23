@@ -1,3 +1,4 @@
+import { LAMP_CELL } from "../src/shared/format";
 import { COLUMNS_X, COLUMNS_Y, VOXEL } from "./config";
 import { Mat, type LandmarkWriter } from "./landmarkWriter";
 import { AMBER, COOL_WHITE, WARM_WHITE, type Colour, type LightMap } from "./lights";
@@ -19,8 +20,8 @@ function placeLampsAlong(line: Point[], spacing: number, offset: number, make: (
   return lamps;
 }
 
-export function buildStreetLamps(features: Feature[], elevation: Elevation, writer: LandmarkWriter, lights: LightMap): Record<string, number> {
-  const lamps: Lamp[] = []; let mapped = 0, placed = 0;
+export function buildStreetLamps(features: Feature[], elevation: Elevation, baseElevation: number, lights: LightMap): { stats: Record<string, number>; lamps: Uint16Array } {
+  const packed: number[] = [], lamps: Lamp[] = []; let mapped = 0, placed = 0;
   for (const f of features) {
     const { highway = "", lit } = f.tags, line = f.lines[0];
     if (!line) continue;
@@ -37,11 +38,10 @@ export function buildStreetLamps(features: Feature[], elevation: Elevation, writ
     if (isolation) { if (kept.some((p) => Math.hypot(p[0] - x, p[1] - y) * VOXEL < isolation)) continue; kept.push([x, y]); }
     placed++;
     const ground = elevation.ground[Math.floor(y) * COLUMNS_X + Math.floor(x)]!;
-    writer.addRun(x * VOXEL, y * VOXEL, ground, height, Mat.Steel);
-    writer.addRun(x * VOXEL, y * VOXEL, ground + height, 1, colour === COOL_WHITE ? Mat.NeonWhite : Mat.LampAmber);
+    packed.push(Math.floor((x * VOXEL) / LAMP_CELL), Math.floor((y * VOXEL) / LAMP_CELL), Math.max(0, Math.round((ground - baseElevation) / LAMP_CELL)), height | (colour === COOL_WHITE ? 256 : 0));
     lights.addLamp(x, y, radius, colour, strength);
   }
-  return { lampsMappedInOsm: mapped, lampsInferred: placed - mapped };
+  return { stats: { lampsMappedInOsm: mapped, lampsInferred: placed - mapped }, lamps: Uint16Array.from(packed) };
 }
 
 /** Holiday decorations on the streets named in the City's 13 Nov 2026 release, plus the big tree at Wellington Nord / Frontenac. */

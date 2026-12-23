@@ -40,3 +40,11 @@ test("the red cross is 33-34 m tall with a 17 m arm span", () => {
   assert.equal(Math.max(...zs) - Math.min(...zs) + 1, 34 - 11);
 });
 test("solar noon altitude on 23 December is 90 - latitude - 23.4", () => { assert.ok(Math.abs(computeSunPosition(12).altitude - 21.2) < 0.1); });
+
+test("King Street reads as road and the close-up ground stays within 1.5 m of the coarse one", () => {
+  const edges = gunzipSync(readFileSync("public/data/edges.bin")), [x, y] = projectLonLatToGrid(-71.891436, 45.400755); let paved = 0;
+  for (let b = -8; b <= 8; b++) for (let a = -8; a <= 8; a++) if (edges[(Math.floor(y) + b) * meta.columnsX + Math.floor(x) + a]! > 128) paved++;
+  assert.ok(paved > 60, `${paved} paved columns`);
+  let far = 0; for (let i = 6 * size; i < 7 * size; i++) if (Math.abs(columns[i]! - 8) > 3) far++;
+  assert.ok(far / size < 0.005, `${far} columns drift`);
+});

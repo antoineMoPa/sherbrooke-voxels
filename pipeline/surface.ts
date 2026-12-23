@@ -2,11 +2,12 @@ import { isTreeMaterial, Mat } from "../src/shared/materials";
 import { COLUMNS_X, COLUMNS_Y, VOXEL } from "./config";
 import type { Feature } from "./osm";
 import { fillPolygon, strokeLine } from "./rasterize";
-import { readShapeHeight, shapeBuilding, type BuildingShape } from "./buildingShapes";
+import { BuildingLooks } from "./buildingLooks";
+import { FINE_AREA, measureArea, readShapeHeight, shapeBuilding, type BuildingShape } from "./buildingShapes";
 import { StreetIndex } from "./orientation";
 import { matchRollToBuildings } from "./roll";
 import type { Elevation, WinterScene } from "./terrain";
-import { findTrees, thinBareCanopy, type Tree } from "./trees";
+import { findTrees, thinCanopy, type Tree } from "./trees";
 import { clearThinStrands } from "./wires";
 
 type Sampler = (column: number, row: number) => number;
@@ -25,13 +26,17 @@ const PATHS = new Set(["footway", "path", "cycleway", "steps", "track"]);
 /** Road width in metres: OSM width, else lanes, else a class default at 3.5 m a lane. */
 export function measureRoadWidth(tags: Record<string, string>): number {
   if (Number(tags.width) > 0) return Number(tags.width);
+  if (tags.service === "driveway") return 3;
   if (tags.highway && PATHS.has(tags.highway)) return 2.4;
   if (tags.railway) return 4;
   return (Number(tags.lanes) || ROAD_LANES[tags.highway ?? ""] || 2) * 3.5;
 }
 
+export function isGroundRoad(f: Feature): boolean { return f.kind === "way" && !isBridge(f) && !isUnderground(f) && !!f.tags.highway && !PATHS.has(f.tags.highway) && !!ROAD_LANES[f.tags.highway]; }
+export function isGroundPath(f: Feature): boolean { return f.kind === "way" && !isBridge(f) && !isUnderground(f) && PATHS.has(f.tags.highway ?? ""); }
+export function isSurfaceParking(f: Feature): boolean { return f.tags.amenity === "parking" && f.kind !== "node" && !isUnderground(f) && !/underground|multi-storey/.test(f.tags.parking ?? ""); }
 export function isBridge(f: Feature): boolean { return f.kind === "way" && !!f.tags.bridge && f.tags.bridge !== "no" && !!(f.tags.highway || f.tags.railway); }
-function isUnderground(f: Feature): boolean { return (!!f.tags.tunnel && f.tags.tunnel !== "no") || Number(f.tags.layer) < 0 || f.tags.highway === "corridor" || f.tags.indoor === "yes"; }
+export function isUnderground(f: Feature): boolean { return (!!f.tags.tunnel && f.tags.tunnel !== "no") || Number(f.tags.layer) < 0 || f.tags.highway === "corridor" || f.tags.indoor === "yes"; }
 
 function paintGround(features: Feature[], winter: WinterScene, columns: Columns, water: Uint8Array): void {
   const { groundMat } = columns;
@@ -42,7 +47,7 @@ function paintGround(features: Feature[], winter: WinterScene, columns: Columns,
     for (const line of f.lines) strokeLine(line, 8 / VOXEL, paint(Mat.SkiRun));
     if (f.lines[0] && f.lines[0].length > 3 && String(f.lines[0][0]) === String(f.lines[0].at(-1))) fillPolygon(f.lines, paint(Mat.SkiRun));
   }
-  for (const f of features) if (f.tags.amenity === "parking" && f.kind !== "node" && !isUnderground(f) && !/underground|multi-storey/.test(f.tags.parking ?? "")) fillPolygon(f.lines, paint(Mat.Parking));
+  for (const f of features) if (isSurfaceParking(f)) fillPolygon(f.lines, paint(Mat.Parking));
   for (const f of features) if (f.tags.natural === "water") fillPolygon(f.lines, (i) => { water[i] = 1; groundMat[i] = winter.brightness[i]! > ICE_BRIGHTNESS ? Mat.Ice : Mat.Water; });
   const lines = features.filter((f) => f.kind === "way" && !isBridge(f) && !isUnderground(f));
   for (const f of lines) if (f.tags.highway && PATHS.has(f.tags.highway)) strokeLine(f.lines[0]!, 0.7, (i) => { if (!water[i]) groundMat[i] = Mat.Path; });
@@ -73,8 +78,8 @@ function readTaggedHeight(tags: Record<string, string>): number {
 /** Heights inside footprints come from lidar; tags are used only where the building is newer than the survey. */
 function raiseBuildings(features: Feature[], { surface }: Elevation, columns: Columns, footprint: Uint8Array, heroes: ReadonlySet<number>, dsm: Sampler, snap: (metres: number) => number): { stats: Record<string, number>; shapes: BuildingShape[] } {
   const roll = matchRollToBuildings(features.filter((f) => f.tags.building && f.kind !== "node" && (f.lines[0]?.length ?? 0) > 3));
-  let measured = 0, tagged = 0, unknown = 0, counted = 0, hidden = 0;
-  const streets = new StreetIndex(features), shapes: BuildingShape[] = [];
+  let measured = 0, tagged = 0, unknown = 0, counted = 0, hidden = 0, coloured = 0;
+  const looks = new BuildingLooks(features), streets = new StreetIndex(features), shapes: BuildingShape[] = [];
   for (const f of features) {
     if (!f.tags.building || f.kind === "node") continue;
     const cells: number[] = [];
@@ -82,13 +87,14 @@ function raiseBuildings(features: Feature[], { surface }: Elevation, columns: Co
     if (!cells.length) continue;
     const heights = cells.map((i) => surface[i]! - columns.ground[i]!).sort((a, b) => a - b);
     const units = roll.get(f.id) ?? [], listed = Math.max(0, ...units.map((u) => u.floors ?? 0));
-    const median = heights[heights.length >> 1]!, fromTags = readTaggedHeight(f.tags) || (listed ? listed * 2.9 + 0.8 : 0), wall = chooseWallMaterial(f);
+    const median = heights[heights.length >> 1]!, fromTags = readTaggedHeight(f.tags) || (listed ? listed * 2.9 + 0.8 : 0), look = looks.chooseLook(f, chooseWallMaterial(f), Math.max(...f.lines.map(measureArea)) < FINE_AREA), wall = look.material;
+    if (look.isWallMeasured) coloured++;
     if (median >= 2) measured++; else if (fromTags) tagged++; else unknown++;
     const base = Math.min(...cells.map((i) => columns.ground[i]!)), rise = median >= 2 ? Math.max(2, heights[heights.length >> 1]! + columns.ground[cells[0]!]! - base) : Math.max(VOXEL, fromTags);
     const estimated = Math.max(1, Math.round((rise - 1) / 3.1)), isPlausible = listed > 0 && rise / listed >= 2.2 && rise / listed <= 7;
     if (isPlausible) counted++;
     const isHome = units.some((u) => u.dwellings) || /house|detached|terrace|residential|apartments/.test(f.tags.building), storey = Math.min(isHome ? 3.6 : 6, Math.max(2.5, rise / (isPlausible ? listed : estimated)));
-    const shape = heroes.has(f.id) ? null : shapeBuilding(f, { base: snap(base), storey, wall, floors: listed, measured: median >= 2, fallback: Math.max(VOXEL, fromTags), isSpired: /church|cathedral|chapel|religious/.test(f.tags.building) }, dsm, streets);
+    const shape = heroes.has(f.id) ? null : shapeBuilding(f, { base: snap(base), storey, wall, look, floors: listed, measured: median >= 2, fallback: Math.max(VOXEL, fromTags), isSpired: /church|cathedral|chapel|religious/.test(f.tags.building) }, dsm, streets);
     if (shape) { shapes.push(shape); if (shape.fromFloors) hidden++; }
     for (const i of cells) {
       if (!heroes.has(f.id)) { columns.storey[i] = Math.round(storey * 10); columns.base[i] = base; }
@@ -102,7 +108,7 @@ function raiseBuildings(features: Feature[], { surface }: Elevation, columns: Co
       } else columns.top[i] = columns.ground[i]! + Math.max(VOXEL, fromTags);
     }
   }
-  return { shapes, stats: { buildingsFromLidar: measured, buildingsFromTags: tagged, buildingsHeightUnknown: unknown, floorsFromRoll: counted, roofsHiddenByTrees: hidden } };
+  return { shapes, stats: { buildingsFromLidar: measured, buildingsFromTags: tagged, buildingsHeightUnknown: unknown, floorsFromRoll: counted, roofsHiddenByTrees: hidden, wallsMeasured: coloured } };
 }
 
 /** Columns touching a building and no taller than it are eaves, not trees. */
@@ -162,6 +168,6 @@ export function buildSurface(features: Feature[], elevation: Elevation, winter: 
   for (const f of features) if (f.tags.highway && ROAD_LANES[f.tags.highway] && f.kind === "way" && !isUnderground(f)) strokeLine(f.lines[0]!, (measureRoadWidth(f.tags) / 2 + 8) / VOXEL, (i) => { streetside[i] = 1; });
   clearRoofEdges(elevation, columns, blocked);
   const canopy = growTrees(elevation, winter, columns, blocked, streetside), trees = findTrees(columns.objectMat, columns.top, columns.ground, columns.groundMat, blocked);
-  thinBareCanopy(trees, columns.objectMat, columns.top, columns.ground);
+  thinCanopy(trees, columns.objectMat, columns.top, columns.ground);
   return { columns, water, shapes: buildings.shapes, trees, stats: { ...buildings.stats, ...canopy, trees: trees.length } };
 }

@@ -8,6 +8,7 @@ export const Mat = {
   Steel: 68, DeckConcrete: 69, DeckRoad: 70, DeckWood: 71, Festive: 72, RustedSteel: 73, FestiveTree: 74, NeonOff: 75, FallsWhite: 76, Granite: 77, Bronze: 78, GraniteDark: 79,
   // Hero buildings: the colour comes from the paint list in meta.json, the material says how light treats it.
   Paint: 128, PaintSteep: 129, GlassDark: 130, GlassLit: 131, SignLit: 132, PaintFloodAmber: 133, PaintFloodWhite: 134,
+  CarBody: 140, CarGlass: 141, Headlight: 142, TailLight: 143, Tyre: 144,
 } as const;
 export type MaterialId = (typeof Mat)[keyof typeof Mat];
 
