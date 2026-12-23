@@ -1,0 +1,100 @@
+{
+  "osmId": 11093700,
+  "confidence": "high",
+  "floors": 5,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#9c4232",
+  "wallBySide": {},
+  "base": {
+    "heightM": 2,
+    "hex": "#9a958b"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#b9b2a4",
+    "cornice": true,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 1.5,
+    "heightM": 2.4,
+    "sillM": 1.2
+  },
+  "windowsBySide": {},
+  "frameHex": "#4d5a4a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8d8d8a"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 20,
+      "bottomM": 0,
+      "topM": 35,
+      "hex": "#9c4232",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "E",
+      "alongPct": 44,
+      "widthM": 4,
+      "bottomM": 35,
+      "topM": 39,
+      "hex": "#3c3a3d",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 10,
+      "bottomM": 35,
+      "topM": 38,
+      "hex": "#9c4232",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 24,
+      "widthM": 11,
+      "bottomM": 24,
+      "topM": 28,
+      "hex": "#9c4232",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 76,
+      "widthM": 11,
+      "bottomM": 24,
+      "topM": 28,
+      "hex": "#9c4232",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 5,
+      "bottomM": 0,
+      "topM": 5,
+      "hex": "#b9b2a4",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Séminaire, red brick with grey stone bands. Commons photo matched to the SE front (counted as E): central tower, two stepped-gable end pavilions, grey stone basement. 5 window rows on wings; roll says 6 (likely basement). Tower has about 8 rows. Arched windows in the tower base and top. Other sides and rear wings unseen."
+}

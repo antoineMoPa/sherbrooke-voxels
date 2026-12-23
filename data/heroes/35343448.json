@@ -1,0 +1,39 @@
+{
+  "osmId": 35343448,
+  "confidence": "low",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 3.4,
+  "wallHex": "#8a7b65",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#3b3a38",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "curtain",
+    "widthM": 2,
+    "gapM": 0.8,
+    "heightM": 2.8,
+    "sillM": 0.3
+  },
+  "windowsBySide": {},
+  "frameHex": "#2a2e33",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#8a7b65"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#b9bab6"
+  },
+  "features": [],
+  "seenSides": [
+    "N"
+  ],
+  "notes": "Édifice 2050 (sign in front): tan-grey masonry with a tall gridded reflective glass wall and solid fascia on top. Only a sliver at the left edge of the street photos, so floor count (4) is estimated from lidar 13 m; E, S, W unseen."
+}

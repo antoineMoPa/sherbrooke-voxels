@@ -1,0 +1,60 @@
+{
+  "osmId": 836203362,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#a95241",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#b5b0a6"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#e8e6e0",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.6,
+    "gapM": 1.5,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#f0f0ec",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "mixed",
+    "hex": "#8f918f"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "W",
+      "alongPct": 26,
+      "widthM": 10,
+      "bottomM": 1,
+      "topM": 8,
+      "hex": "#f0efea",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "W",
+      "alongPct": 65,
+      "widthM": 2,
+      "bottomM": 2.8,
+      "topM": 3.6,
+      "hex": "#eceae2",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "404 Bowen, red brick. North half: older house with two white wooden porches over lattice, partly behind cedars, pale hip roof. South half: flat-roofed block with white cornice, beige brick spandrel strips between windows (not expressed), small gabled door canopy. Raised on a slope with a low half-basement row. N, S, E barely or not seen."
+}

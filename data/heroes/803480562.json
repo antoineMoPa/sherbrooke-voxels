@@ -1,0 +1,50 @@
+{
+  "osmId": 803480562,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#8b4432",
+  "wallBySide": {},
+  "base": {
+    "heightM": 3.5,
+    "hex": "#d9c9a0"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#d9c9a0",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.3,
+    "gapM": 1.8,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e6e0",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8f8f8c"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 2.6,
+      "topM": 3.5,
+      "hex": "#54458c",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Uncertain ID: likely the red brick building with cream ground floor and purple awning, only a sliver at the right edge of photo 1. The white 2-storey balcony house beside it appears to be the corner neighbour. Lidar median 3 m reflects the low rear wing."
+}

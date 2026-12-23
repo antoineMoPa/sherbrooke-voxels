@@ -1,0 +1,47 @@
+{
+  "osmId": 834263368,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#87946f",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#2f2d2a",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2.3,
+    "heightM": 1.3,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#2b2b28",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#6e604f"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "W",
+      "alongPct": 25,
+      "widthM": 3,
+      "bottomM": 3.2,
+      "topM": 4.3,
+      "hex": "#262626",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Only the north end of the W side shows, at the edge of photo 1 behind a spruce: sage-green horizontal siding, brown shingle gable roof, black-railed balcony, orange-wood door. Identified from position and the brown aerial roof; the flat beige building farther north is another one. Photo 2 shows only trees and a car."
+}

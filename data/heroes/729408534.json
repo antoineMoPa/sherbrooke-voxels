@@ -1,0 +1,56 @@
+{
+  "osmId": 729408534,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.5,
+  "wallHex": "#cbbfa6",
+  "wallBySide": {},
+  "base": {
+    "heightM": 3,
+    "hex": "#aaa9a3"
+  },
+  "upper": {
+    "fromFloor": 3,
+    "hex": "#b9936a"
+  },
+  "trim": {
+    "hex": "#33363a",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 5,
+    "gapM": 1.5,
+    "heightM": 2.4,
+    "sillM": 0.6
+  },
+  "windowsBySide": {},
+  "frameHex": "#2c3034",
+  "storefront": null,
+  "parapet": {
+    "heightM": 0.5,
+    "hex": "#3a3d40"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a5a49e"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 25,
+      "widthM": 6,
+      "bottomM": 6,
+      "topM": 7.5,
+      "hex": "#33363a",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Oculo Vision, 1125 King (2017). Photo 1 shows the street (south) face obliquely: beige stone, large dark-framed windows, grey block lower level, tan wood-look siding high up, dark canopy toward the west end. Photo 2 shows houses past the building, not this one. East, north and west not seen clearly."
+}

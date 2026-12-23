@@ -1,0 +1,88 @@
+{
+  "osmId": 155235399,
+  "confidence": "medium",
+  "floors": 6,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#8d857a",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#2e2a28",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 1.8,
+    "heightM": 2.6,
+    "sillM": 0.4
+  },
+  "windowsBySide": {},
+  "frameHex": "#22262a",
+  "storefront": {
+    "sides": [
+      "N",
+      "E"
+    ],
+    "heightM": 4,
+    "bandHex": "#5a514a"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#2b2725"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a9aca8"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 45,
+      "widthM": 14,
+      "bottomM": 4.5,
+      "topM": 6.5,
+      "hex": "#f2f2f2",
+      "glows": true
+    },
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 65,
+      "widthM": 6,
+      "bottomM": 4.5,
+      "topM": 6.5,
+      "hex": "#e8262c",
+      "glows": true
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 5,
+      "bottomM": 19,
+      "topM": 21,
+      "hex": "#e8262c",
+      "glows": true
+    },
+    {
+      "type": "canopy",
+      "side": "E",
+      "alongPct": 65,
+      "widthM": 10,
+      "bottomM": 3.5,
+      "topM": 4.5,
+      "hex": "#2b2725",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E",
+    "N"
+  ],
+  "notes": "Grand Times Hotel. Two night/dusk Commons photos, so colours are estimates. Grey-beige vertical stone panels alternate with tall dark glazing; dark top floor under a wide overhanging flat roof. Porte-cochere on E, red TiMES roof-edge sign on E, big lit name on the N end. Night accent lights (blue/green) not modelled. S and W unseen."
+}

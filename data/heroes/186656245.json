@@ -1,0 +1,63 @@
+{
+  "osmId": 186656245,
+  "confidence": "low",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#dcc99b",
+  "wallBySide": {},
+  "base": {
+    "heightM": 3,
+    "hex": "#a8654a"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#c9b98f",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 5,
+    "gapM": 3,
+    "heightM": 3.5,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#8f968c",
+  "storefront": null,
+  "parapet": {
+    "heightM": 0.8,
+    "hex": "#dcc99b"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a2a29d"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "S",
+      "alongPct": 5,
+      "widthM": 3,
+      "bottomM": 0,
+      "topM": 7,
+      "hex": "#dcc99b",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "W",
+      "alongPct": 90,
+      "widthM": 6,
+      "bottomM": 3.5,
+      "topM": 4.5,
+      "hex": "#d5c293",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "1495 King. Identified by inference: GPS lags about 35 m, so the near brick-and-beige store at the right of photo 1 is taken as this building (corner pier and curved canopy fit the SW chamfer and 7 m lidar max). The GGC bookstore in the photos is the next building west, across Argyll, NOT this one."
+}

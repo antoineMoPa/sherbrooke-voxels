@@ -1,0 +1,40 @@
+{
+ "osmId": 382141830,
+ "confidence": "high",
+ "floors": 1,
+ "heightOverrideM": null,
+ "groundFloorM": 7,
+ "wallHex": "#a8403c",
+ "wallBySide": {},
+ "base": {
+  "heightM": 3,
+  "hex": "#8f8b84"
+ },
+ "upper": null,
+ "trim": {
+  "hex": "#e8603f",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 1.2,
+  "gapM": 3.5,
+  "heightM": 1.6,
+  "sillM": 1.5
+ },
+ "windowsBySide": {},
+ "frameHex": "#e6e2da",
+ "storefront": null,
+ "parapet": null,
+ "roof": {
+  "form": "mixed",
+  "hex": "#e65a3c"
+ },
+ "features": [],
+ "seenSides": [
+  "N",
+  "W"
+ ],
+ "notes": "Centrale Frontenac hydro station: red painted walls, grey stone base, bright red-orange metal gable roof over the north part, flat grey roof on the south part (aerial). Few small white windows. Commons photos taken downstream; south and east unseen. Base height estimated."
+}

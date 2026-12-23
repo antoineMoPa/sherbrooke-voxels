@@ -1,0 +1,34 @@
+{
+  "osmId": 723278958,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#5a5450",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d5cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 2,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#d8d8d4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8d8d8a"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Building not visible: photo 1 shows the A&W, Starbucks and Promenades King signs further west; our 2-storey block at 2185 King is out of frame to the right. Photo 2 is blocked by traffic and does not show it. Placeholder values from aerial and roll."
+}

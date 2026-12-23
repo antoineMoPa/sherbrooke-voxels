@@ -1,0 +1,86 @@
+{
+  "osmId": 848640759,
+  "confidence": "high",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#a35242",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e6e3da",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 1.8,
+    "heightM": 2.3,
+    "sillM": 0.9
+  },
+  "windowsBySide": {
+    "N": {
+      "style": "punched",
+      "widthM": 1.9,
+      "gapM": 1.8,
+      "heightM": 1.3,
+      "sillM": 1.6
+    }
+  },
+  "frameHex": "#e8e6df",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "mixed",
+    "hex": "#3a3c41"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 80,
+      "widthM": 13,
+      "bottomM": 4.5,
+      "topM": 11,
+      "hex": "#a35242",
+      "glows": false
+    },
+    {
+      "type": "dormers",
+      "side": "W",
+      "alongPct": 22,
+      "widthM": 14,
+      "bottomM": 4.7,
+      "topM": 6.8,
+      "hex": "#4a4a4c",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "W",
+      "alongPct": 35,
+      "widthM": 3.5,
+      "bottomM": 0,
+      "topM": 4,
+      "hex": "#eeeae2",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "centre",
+      "alongPct": 50,
+      "widthM": 2,
+      "bottomM": 10,
+      "topM": 15,
+      "hex": "#dedcd4",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "N"
+  ],
+  "notes": "One Commons photo from the north: brick gabled hall (curved bay window in NW gable, five low windows on NE flank, white cupola) and mansard wing with arched windows, dormers and white portico. Curved bay window not modelled."
+}

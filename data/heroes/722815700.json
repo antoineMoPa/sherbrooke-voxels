@@ -1,0 +1,57 @@
+{
+  "osmId": 722815700,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#e4e5e4",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#c22f38",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 0.6,
+    "gapM": 1.2,
+    "heightM": 2,
+    "sillM": 1
+  },
+  "windowsBySide": {},
+  "frameHex": "#8d989c",
+  "storefront": {
+    "sides": [
+      "E",
+      "S"
+    ],
+    "heightM": 3,
+    "bandHex": "#c22f38"
+  },
+  "parapet": {
+    "heightM": 1.2,
+    "hex": "#eaebea"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a8a8a3"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 45,
+      "widthM": 9,
+      "bottomM": 3.6,
+      "topM": 4.6,
+      "hex": "#c22f38",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Toyota used-vehicle building ('Véhicules d'occasion'), seen in photo 2: white walls, narrow slot windows, glazed showroom part, white fascia with red stripe and Toyota lettering. Photos 1 and 3 mainly show the main dealership across Fraser. South glazing is assumed from the showroom front; sign position is estimated."
+}

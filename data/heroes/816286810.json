@@ -1,0 +1,42 @@
+{
+  "osmId": 816286810,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#aeaba3",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1.5,
+    "hex": "#8f8b82"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#3b3a39",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2.8,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e4e4e0",
+  "storefront": null,
+  "parapet": {
+    "heightM": 0.5,
+    "hex": "#3b3a39"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#9a9a95"
+  },
+  "features": [],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "16-unit 1963 block at 600 Jacques-Cartier. Taken as the near grey building in photos 1 and 3: pale stucco, vertical stone strip with windows, three floors over a half basement, dark flat fascia. Backlit and behind trees; could be confused with the southern neighbour. The red brick block beyond is not this building."
+}

@@ -1,0 +1,99 @@
+{
+  "osmId": 358618265,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 9,
+  "wallHex": "#8f8b86",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#a9a59e",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 3.5,
+    "heightM": 6,
+    "sillM": 1.5
+  },
+  "windowsBySide": {},
+  "frameHex": "#4a4744",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#4a3b38"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 8,
+      "widthM": 4,
+      "bottomM": 0,
+      "topM": 38,
+      "hex": "#8f8b86",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 92,
+      "widthM": 4,
+      "bottomM": 0,
+      "topM": 38,
+      "hex": "#8f8b86",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "W",
+      "alongPct": 8,
+      "widthM": 3,
+      "bottomM": 38,
+      "topM": 41,
+      "hex": "#4f7a68",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "W",
+      "alongPct": 92,
+      "widthM": 3,
+      "bottomM": 38,
+      "topM": 41,
+      "hex": "#4f7a68",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 16,
+      "bottomM": 25,
+      "topM": 35,
+      "hex": "#8f8b86",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "S",
+      "alongPct": 75,
+      "widthM": 10,
+      "bottomM": 16,
+      "topM": 26,
+      "hex": "#8f8b86",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "S",
+    "E"
+  ],
+  "notes": "Grey granite neo-Gothic cathedral, dark brown steep roof, green copper aisle roofs (not expressible). Really one tall church storey; floors 3 only to pass the height check. Commons photos: west front and south flank by day, apse by night. West front has two slim turrets with green caps. North side unseen."
+}

@@ -1,0 +1,53 @@
+{
+  "osmId": 27629603,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 8,
+  "wallHex": "#8f4636",
+  "wallBySide": {},
+  "base": {
+    "heightM": 0.8,
+    "hex": "#aaa59b"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#aaa59b",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.9,
+    "gapM": 2.3,
+    "heightM": 5.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#25272b",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1.5,
+    "hex": "#35363b"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#77756f"
+  },
+  "features": [
+    {
+      "type": "columns",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 23,
+      "bottomM": 0,
+      "topM": 8,
+      "hex": "#aaa59b",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Commons photo of the entrance front: red brick, concrete pilasters and lintel, seven tall dark-framed windows, dark sloped fascia. Taken as the W front (matches the 23 m wall and morning backlight), not certain. Entrance wing is one tall window row; floors 2 covers the taller central block (lidar p90 18 m)."
+}

@@ -1,0 +1,34 @@
+{
+  "osmId": 845375396,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#9a5846",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e6e2da",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2,
+    "heightM": 1.6,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#eeeeea",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#b4b5b2"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not verified. Photo 2 shows only trees and the bridge. Photo 1 shows an older red-brick house with green cornice and arched window behind shrubs, probably not this 1990 23-unit building. Brick colour and windows are a placeholder from that view; only the flat pale roof (aerial) and 3 floors (roll, lidar) are reliable."
+}

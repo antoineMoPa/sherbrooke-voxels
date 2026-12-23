@@ -1,0 +1,101 @@
+{
+  "osmId": 12666426,
+  "confidence": "high",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#9c4a3a",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1.3,
+    "hex": "#bdb8ae"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#55534f",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2.6,
+    "gapM": 2.5,
+    "heightM": 2.6,
+    "sillM": 1.3
+  },
+  "windowsBySide": {},
+  "frameHex": "#595a5c",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "hip",
+    "hex": "#4a4d53"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "S",
+      "alongPct": 63,
+      "widthM": 10,
+      "bottomM": 0,
+      "topM": 8.4,
+      "hex": "#9c4a3a",
+      "glows": false
+    },
+    {
+      "type": "chimney",
+      "side": "centre",
+      "alongPct": 40,
+      "widthM": 1,
+      "bottomM": 5,
+      "topM": 8.2,
+      "hex": "#9c4a3a",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 60,
+      "bottomM": 3.8,
+      "topM": 4.3,
+      "hex": "#4b4945",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "N",
+      "alongPct": 50,
+      "widthM": 60,
+      "bottomM": 3.8,
+      "topM": 4.3,
+      "hex": "#4b4945",
+      "glows": false
+    },
+    {
+      "type": "dormers",
+      "side": "S",
+      "alongPct": 17,
+      "widthM": 28,
+      "bottomM": 4.5,
+      "topM": 7,
+      "hex": "#c3bfb4",
+      "glows": false
+    },
+    {
+      "type": "dormers",
+      "side": "N",
+      "alongPct": 83,
+      "widthM": 28,
+      "bottomM": 4.5,
+      "topM": 7,
+      "hex": "#c3bfb4",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "N"
+  ],
+  "notes": "Former 1927 rail station: long one-storey red brick, grey plinth, arched windows, deep bracketed eaves, dark shingle hip roofs. Two-storey central pavilion on the track (S) side. West wing has pale dormers. Commons photos: C1 sees S, C2 sees N. Short E and W ends unseen."
+}

@@ -1,0 +1,34 @@
+{
+  "osmId": 724693007,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#a59a8c",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d2c6",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.3,
+    "gapM": 1.8,
+    "heightM": 1.6,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3a3a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8b8b88"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not visible: photo 1 shows the neighbouring 4-storey brick Place 1335 beyond Rue Metcalfe, photo 2 mostly the other side of King. GPS drift likely puts this building just out of frame. Wall, trim and windows are neutral placeholders. Flat grey roof from aerial, 3 floors from roll and lidar."
+}

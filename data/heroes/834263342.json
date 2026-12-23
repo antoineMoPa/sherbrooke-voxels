@@ -1,0 +1,57 @@
+{
+  "osmId": 834263342,
+  "confidence": "medium",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#b96a50",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d6c8b4",
+    "cornice": true,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.6,
+    "gapM": 2.4,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#eeece6",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#6b4a3f"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 38,
+      "widthM": 6,
+      "bottomM": 0,
+      "topM": 15.5,
+      "hex": "#c08a68",
+      "glows": false
+    },
+    {
+      "type": "balconies",
+      "side": "W",
+      "alongPct": 80,
+      "widthM": 4,
+      "bottomM": 3,
+      "topM": 13,
+      "hex": "#cfc6b0",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Habitations L'Équerre, 14 Jean-Maurice: 4-storey salmon-red brick with pale bands, projecting stair bay with beige crown, stacked balconies/beige bay toward the south end. Seen from afar behind cedars and trees; N, E, S not seen clearly."
+}

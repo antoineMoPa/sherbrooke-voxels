@@ -1,0 +1,34 @@
+{
+  "osmId": 839180459,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#b59a86",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 2.2,
+    "heightM": 1.4,
+    "sillM": 1
+  },
+  "windowsBySide": {},
+  "frameHex": "#e4e4e0",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#5b4b43"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not visible in either street photo (road and trees only). From the aerial: two-storey apartment block with brown shingle gable roof, ridge along the long axis, stepped front and back, small entrance porches. Wall colour is a guess from a faint tan strip on the E end; windows are placeholders."
+}

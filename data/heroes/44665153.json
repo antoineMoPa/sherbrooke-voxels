@@ -1,0 +1,53 @@
+{
+  "osmId": 44665153,
+  "confidence": "low",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#a5a29b",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#a9a79f"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#d9d9d5",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 2.2,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#eeeeea",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#3a332e"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#4e504c"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "W",
+      "alongPct": 30,
+      "widthM": 8,
+      "bottomM": 3,
+      "topM": 12,
+      "hex": "#2c2c2e",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Identification doubtful: GPS/heading do not fit the footprint. Described the grey-brick 4-storey block with black balconies seen beyond the parking in photos 1-2; lidar 13 m agrees. Name suggests a Saint-Paul bookshop, but no sign is visible."
+}

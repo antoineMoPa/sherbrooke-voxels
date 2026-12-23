@@ -1,0 +1,34 @@
+{
+  "osmId": 815731358,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#8c4a38",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d5cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 2,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#d8d8d4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#3f4042"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Mostly hidden by trees. Photo 1 shows only fragments of brick and white porch posts on the east side; photo 2 shows the buildings across the street (west side). Placeholder values from aerial and roll."
+}

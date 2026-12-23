@@ -1,0 +1,73 @@
+{
+  "osmId": 155230162,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#9e5142",
+  "wallBySide": {},
+  "base": {
+    "heightM": 3,
+    "hex": "#b5b0a6"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#34373a",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "ribbon",
+    "widthM": 24,
+    "gapM": 4,
+    "heightM": 1.8,
+    "sillM": 1.1
+  },
+  "windowsBySide": {},
+  "frameHex": "#35393d",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1.5,
+    "hex": "#9e5142"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a6a6a2"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "E",
+      "alongPct": 62,
+      "widthM": 9,
+      "bottomM": 3,
+      "topM": 7,
+      "hex": "#d8d8d4",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "E",
+      "alongPct": 72,
+      "widthM": 36,
+      "bottomM": 8,
+      "topM": 9,
+      "hex": "#c79a66",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 95,
+      "widthM": 3,
+      "bottomM": 10,
+      "topM": 11,
+      "hex": "#2e2a28",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Police HQ (Édifice Édouard-Moreau), one Commons photo, matched to the east side. Red brick, two window rows over a grey lower level exposed at the north end, wood-tone sunshade, flat entrance canopy, 'SPS' letters. South part of the east face has a dark curtain-wall upper storey. The radio mast behind (likely the 31.6 m lidar max) and the rust sculpture are not modelled."
+}

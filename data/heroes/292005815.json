@@ -1,0 +1,85 @@
+{
+  "osmId": 292005815,
+  "confidence": "high",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#a9523a",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#d3ac87"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#e3ddd0",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2.4,
+    "gapM": 1.2,
+    "heightM": 1.9,
+    "sillM": 0.9
+  },
+  "windowsBySide": {
+    "E": {
+      "style": "punched",
+      "widthM": 1.2,
+      "gapM": 7,
+      "heightM": 1.2,
+      "sillM": 1.2
+    }
+  },
+  "frameHex": "#33353a",
+  "storefront": {
+    "sides": [
+      "S"
+    ],
+    "heightM": 4,
+    "bandHex": "#b9bdc0"
+  },
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8e8d87"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 26,
+      "bottomM": 3.8,
+      "topM": 4.6,
+      "hex": "#b9bdc0",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 92,
+      "widthM": 4,
+      "bottomM": 4,
+      "topM": 5.8,
+      "hex": "#d5d8da",
+      "glows": true
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 25,
+      "widthM": 5,
+      "bottomM": 11,
+      "topM": 14,
+      "hex": "#20242c",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Place 1335 (CBC/Radio-Canada): red-orange brick, four storeys. S: glazed dark-framed ground floor on a beige stone base, silver canopy, red-orange slanted vertical fins on upper floors (not expressible). E: mostly blank brick, few small windows, grey band, CBC Info board. Rooftop dish and W, N sides not modelled."
+}

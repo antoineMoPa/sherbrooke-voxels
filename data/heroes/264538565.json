@@ -1,0 +1,51 @@
+{
+  "osmId": 264538565,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#a0947f",
+  "wallBySide": {},
+  "base": {
+    "heightM": 4,
+    "hex": "#4d4037"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#5c5044",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1,
+    "gapM": 2.2,
+    "heightM": 2,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#4a3f36",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "mixed",
+    "hex": "#8c8c89"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "W",
+      "alongPct": 30,
+      "widthM": 6,
+      "bottomM": 3.5,
+      "topM": 4.5,
+      "hex": "#b3a892",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "S"
+  ],
+  "notes": "Photo 2: corner of King Est, tan stucco three storeys, dark wood ground floor, BAR SALON sign on the side-street (W) face, red brick rear section. Photo 1 shows a brick mansard house No. 32, possibly the north wing; not used, address does not match the roll (103/107 King). Roll says 4 floors; photo shows 3."
+}

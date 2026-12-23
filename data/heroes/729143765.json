@@ -1,0 +1,36 @@
+{
+  "osmId": 729143765,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#7f9cb0",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#8a6252",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.1,
+    "gapM": 1.6,
+    "heightM": 1.7,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#ebe3c4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8f8f8c"
+  },
+  "features": [],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Corner building east of door 907, so 901: blue-grey clapboard, brown bracketed cornice, cream window frames, 3 storeys. Only its west edge is in photos 1 and 2; the rest is out of frame. The red brick with black galleries is the western neighbour."
+}

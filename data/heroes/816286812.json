@@ -1,0 +1,59 @@
+{
+  "osmId": 816286812,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#895a3e",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#34343a",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.3,
+    "gapM": 1.8,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {
+    "N": {
+      "style": "none",
+      "widthM": 0,
+      "gapM": 0,
+      "heightM": 0,
+      "sillM": 0
+    }
+  },
+  "frameHex": "#e0e0dc",
+  "storefront": null,
+  "parapet": {
+    "heightM": 0.5,
+    "hex": "#34343a"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#9a9a96"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "W",
+      "alongPct": 18,
+      "widthM": 4,
+      "bottomM": 0.5,
+      "topM": 9.5,
+      "hex": "#2e3034",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "N",
+    "W"
+  ],
+  "notes": "Brown brick 3-storey block, blank north wall with a row of white heat pumps, stacked dark balconies near the north end of the west front, flat roof with dark overhang. South part of the west front hidden by trees. Backlit, so colour is estimated."
+}

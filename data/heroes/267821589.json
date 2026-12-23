@@ -1,0 +1,82 @@
+{
+  "osmId": 267821589,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#b3b7ba",
+  "wallBySide": {
+    "E": "#5a5b60",
+    "N": "#b3b7ba"
+  },
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#8d9296",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 1.8,
+    "heightM": 2.4,
+    "sillM": 1
+  },
+  "windowsBySide": {
+    "E": {
+      "style": "punched",
+      "widthM": 2.6,
+      "gapM": 2.4,
+      "heightM": 1.7,
+      "sillM": 1
+    }
+  },
+  "frameHex": "#26282b",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#a6abae"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#8f9092"
+  },
+  "features": [
+    {
+      "type": "columns",
+      "side": "W",
+      "alongPct": 47,
+      "widthM": 11,
+      "bottomM": 0,
+      "topM": 14,
+      "hex": "#6f747a",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "W",
+      "alongPct": 47,
+      "widthM": 12,
+      "bottomM": 14,
+      "topM": 15,
+      "hex": "#4c5055",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "W",
+      "alongPct": 47,
+      "widthM": 6,
+      "bottomM": 3,
+      "topM": 5,
+      "hex": "#1f2a38",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "E"
+  ],
+  "notes": "Commons photos. W (plaza, 50 Place de la Cité): grey granite, 3 window rows, fluted piers, tall glazed entrance bay with two rounded dark granite columns. E (rear): dark grey panels with light dashes, grouped windows. South (King) face not seen."
+}

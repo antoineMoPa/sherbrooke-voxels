@@ -1,0 +1,42 @@
+{
+  "osmId": 816286813,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#76564a",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#8f8a82"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#a7a7a2",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 2,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#d5d5d0",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#8d8e8c"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#b0b0aa"
+  },
+  "features": [],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Taken as the nearest brick block at left of photo 1: 3 floors plus half-basement windows, brown brick with a wide beige-grey siding window bay (not modelled). Camera lag makes it possibly confusable with the neighbour to the south."
+}

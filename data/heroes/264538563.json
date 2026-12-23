@@ -1,0 +1,34 @@
+{
+  "osmId": 264538563,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#a89c90",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3a3a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#b5b7b5"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not visible in the only photo: the camera looks north across King Est, and this building is off frame to the right. The 4-storey chamfered brick block in the photo does not match the 8 m lidar height or footprint. Flat light grey roof from the aerial; 2 floors from the roll. Wall, trim and windows are neutral placeholders."
+}

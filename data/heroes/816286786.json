@@ -1,0 +1,39 @@
+{
+  "osmId": 816286786,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#a89d8d",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e3e1da",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 2.3,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#ecebe6",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#55504a"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#8b8a86"
+  },
+  "features": [],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "540 Malouin. GPS drift: took the flat-roofed beige-grey brick block at the far left of photo 1 (3 floors, matches lidar 9 m); only a sliver is visible. Gabled houses in photos 2-3 are neighbours. Other sides unseen."
+}

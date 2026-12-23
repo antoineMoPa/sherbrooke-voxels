@@ -1,0 +1,68 @@
+{
+ "osmId": 259400361,
+ "confidence": "medium",
+ "floors": 4,
+ "heightOverrideM": null,
+ "groundFloorM": 4,
+ "wallHex": "#2b3646",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#9a9c99",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "curtain",
+  "widthM": 1.5,
+  "gapM": 0.2,
+  "heightM": 3,
+  "sillM": 0.3
+ },
+ "windowsBySide": {},
+ "frameHex": "#1c2430",
+ "storefront": null,
+ "parapet": null,
+ "roof": {
+  "form": "flat",
+  "hex": "#989894"
+ },
+ "features": [
+  {
+   "type": "tower",
+   "side": "N",
+   "alongPct": 8,
+   "widthM": 8,
+   "bottomM": 0,
+   "topM": 17,
+   "hex": "#b4ab96",
+   "glows": false
+  },
+  {
+   "type": "sign",
+   "side": "N",
+   "alongPct": 8,
+   "widthM": 3.5,
+   "bottomM": 12.5,
+   "topM": 15.5,
+   "hex": "#139a5b",
+   "glows": false
+  },
+  {
+   "type": "canopy",
+   "side": "E",
+   "alongPct": 30,
+   "widthM": 8,
+   "bottomM": 3.5,
+   "topM": 4.3,
+   "hex": "#a9aaa6",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "N",
+  "E"
+ ],
+ "notes": "Office block with dark blue-grey curtain glass and a ribbed beige concrete shaft at the north-east corner carrying a green square logo with a white house. Low glazed entrance pavilion with grey canopy seen on the east side; its position is approximate. Autumn oaks hide most of the north face."
+}

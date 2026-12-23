@@ -1,0 +1,67 @@
+{
+  "osmId": 722762202,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#8c403c",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#38302e",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1,
+    "gapM": 1.8,
+    "heightM": 1.9,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#2b2727",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "hip",
+    "hex": "#8d5c4c"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "E",
+      "alongPct": 75,
+      "widthM": 7,
+      "bottomM": 3.5,
+      "topM": 4.8,
+      "hex": "#2b2727",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 75,
+      "widthM": 7,
+      "bottomM": 0,
+      "topM": 7,
+      "hex": "#2b2727",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 80,
+      "widthM": 4,
+      "bottomM": 3,
+      "topM": 4.5,
+      "hex": "#1f1d1f",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Photo 2 (44 m): two-storey dark red building with two-level gallery on black posts, overhanging eaves, Vinestrie and Studio Quantum signs; position and height match. Dossier name Pho Loc Vietnamien not seen. Photo 1 does not show it clearly. South front mostly hidden."
+}

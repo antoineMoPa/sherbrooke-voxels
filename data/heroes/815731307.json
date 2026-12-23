@@ -1,0 +1,34 @@
+{
+  "osmId": 815731307,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#b0aca4",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#2b2b2b",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#9c9c98"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "752 Malouin. Not visible: the photos show a tall hedge with a low roof behind it and a gabled house further on, neither matching this flat-roofed 3-storey block."
+}

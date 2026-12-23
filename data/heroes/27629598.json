@@ -1,0 +1,74 @@
+{
+  "osmId": 27629598,
+  "confidence": "high",
+  "floors": 5,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#8e3f31",
+  "wallBySide": {},
+  "base": {
+    "heightM": 4.5,
+    "hex": "#97806a"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#b9b5a8",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 1.8,
+    "heightM": 2.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e8e4",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1.5,
+    "hex": "#8e3f31"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#7d7f7c"
+  },
+  "features": [
+    {
+      "type": "porch",
+      "side": "N",
+      "alongPct": 60,
+      "widthM": 6,
+      "bottomM": 0,
+      "topM": 12,
+      "hex": "#b4b2aa",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 10,
+      "widthM": 6,
+      "bottomM": 19,
+      "topM": 24,
+      "hex": "#8e3f31",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 94,
+      "widthM": 7,
+      "bottomM": 0,
+      "topM": 24,
+      "hex": "#8e3f31",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "N",
+    "W"
+  ],
+  "notes": "Collège Mont Notre-Dame (Commons photo, NW corner). Red brick pilasters on a fieldstone ground level, grey stone cornice, brick parapet with copper-green crests, stone entrance with statue on N. 5 floors per roll, stone level counted as floor 1. Round top windows on N not modelled. E and S hidden."
+}

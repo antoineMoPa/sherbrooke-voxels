@@ -1,0 +1,66 @@
+{
+  "osmId": 722762197,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#b08855",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#4a4540",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2.5,
+    "gapM": 2,
+    "heightM": 1.6,
+    "sillM": 1
+  },
+  "windowsBySide": {
+    "S": {
+      "style": "curtain",
+      "widthM": 3,
+      "gapM": 1,
+      "heightM": 3.2,
+      "sillM": 0.3
+    }
+  },
+  "frameHex": "#25272a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#b9b9b4"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 55,
+      "widthM": 6,
+      "bottomM": 5.5,
+      "topM": 7.5,
+      "hex": "#2a3f66",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 8,
+      "widthM": 2,
+      "bottomM": 0,
+      "topM": 8,
+      "hex": "#c9bda4",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "LD (Lafleur-Davey) real estate agency, seen only in photo 2: tan brick, stone pillar at the SE corner, tall dark glazing on S, blue and black LD sign high on E, lower stone-based wing with a dark window. Photos 1 and 3 look past it at the Bar du Chat Noir across Bryant. N and W unseen."
+}

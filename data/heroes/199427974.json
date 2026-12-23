@@ -1,0 +1,116 @@
+{
+  "osmId": 199427974,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#dcc88c",
+  "wallBySide": {},
+  "base": {
+    "heightM": 4.8,
+    "hex": "#d8d3bf"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#a9b8c4",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2.6,
+    "heightM": 2.0,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#d9d3c0",
+  "storefront": {
+    "sides": [
+      "E"
+    ],
+    "heightM": 3.5,
+    "bandHex": "#5a3d36"
+  },
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#86877f"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 34,
+      "widthM": 2,
+      "bottomM": 6,
+      "topM": 13,
+      "hex": "#23272a",
+      "glows": true
+    },
+    {
+      "type": "canopy",
+      "side": "E",
+      "alongPct": 42,
+      "widthM": 8,
+      "bottomM": 3.6,
+      "topM": 5.4,
+      "hex": "#4a4b50",
+      "glows": true
+    },
+    {
+      "type": "balconies",
+      "side": "E",
+      "alongPct": 8,
+      "widthM": 1.5,
+      "bottomM": 6,
+      "topM": 7.5,
+      "hex": "#2b2b2b",
+      "glows": false
+    },
+    {
+      "type": "balconies",
+      "side": "E",
+      "alongPct": 77,
+      "widthM": 2,
+      "bottomM": 7,
+      "topM": 8.5,
+      "hex": "#2b2b2b",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 43,
+      "widthM": 7,
+      "bottomM": 14,
+      "topM": 18,
+      "hex": "#dcc88c",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 8,
+      "widthM": 2.5,
+      "bottomM": 13,
+      "topM": 15.5,
+      "hex": "#dcc88c",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 85,
+      "widthM": 4,
+      "bottomM": 14,
+      "topM": 17,
+      "hex": "#dcc88c",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Théâtre Granada: pale yellow stucco front, blue-grey pilaster strips, cream stone ground floor, shaped Spanish-revival gables, vertical GRANADA sign and lit marquee. Only the E (Wellington) front seen. Sides and large rear hall unseen. Roll merges four addresses with 1-3 floors."
+}

@@ -1,0 +1,34 @@
+{
+ "osmId": 839180469,
+ "confidence": "low",
+ "floors": 1,
+ "heightOverrideM": null,
+ "groundFloorM": 3.2,
+ "wallHex": "#9a7f6a",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#d8d4ca",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 1.4,
+  "gapM": 2,
+  "heightM": 1.4,
+  "sillM": 0.9
+ },
+ "windowsBySide": {},
+ "frameHex": "#e8e6e0",
+ "storefront": null,
+ "parapet": null,
+ "roof": {
+  "form": "gable",
+  "hex": "#56463d"
+ },
+ "features": [],
+ "seenSides": [],
+ "notes": "Photo looks along the road and does not show the building. Placeholder values; only the brown roof comes from the aerial."
+}

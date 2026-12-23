@@ -1,0 +1,42 @@
+{
+  "osmId": 311460690,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#d9d6cc",
+  "wallBySide": {},
+  "base": {
+    "heightM": 4,
+    "hex": "#a8a296"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#b9b4a8",
+    "cornice": false,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 2.5,
+    "heightM": 2.6,
+    "sillM": 0.6
+  },
+  "windowsBySide": {},
+  "frameHex": "#22262e",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#1f2733"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a5a49e"
+  },
+  "features": [],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "2171 King (pylon sign). Taken as the cream-sided building at the right edge of both photos: cream siding, stone-block ground floor with tall dark windows, dark glass band on top. Only a slice of one face is visible. The tan noovo building further west is another property."
+}

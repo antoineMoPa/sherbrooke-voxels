@@ -1,0 +1,60 @@
+{
+  "osmId": 1413923868,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.5,
+  "wallHex": "#a8462f",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#8a8780"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#e6e2d6",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.1,
+    "gapM": 1.8,
+    "heightM": 2,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e6de",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "hip",
+    "hex": "#55585a"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "S",
+      "alongPct": 35,
+      "widthM": 6,
+      "bottomM": 9,
+      "topM": 14,
+      "hex": "#a8462f",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 40,
+      "widthM": 5,
+      "bottomM": 3.5,
+      "topM": 4.2,
+      "hex": "#e6e2d6",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Tall red brick building with white trim, pointed windows, cross-shaped tracery window, white entrance canopy and Atelier Boréal yard sign. Taken as this corner footprint; the flat-roofed 1189-1191 block with the pergola lies further west. East side not clearly seen."
+}

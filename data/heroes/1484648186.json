@@ -1,0 +1,86 @@
+{
+  "osmId": 1484648186,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#8d6a4c",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e6e5e1",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2.6,
+    "gapM": 1.6,
+    "heightM": 2.2,
+    "sillM": 0.9
+  },
+  "windowsBySide": {
+    "N": {
+      "style": "curtain",
+      "widthM": 3,
+      "gapM": 1,
+      "heightM": 3,
+      "sillM": 0.6
+    }
+  },
+  "frameHex": "#e8e8e6",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#a9aba9"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 20,
+      "widthM": 16,
+      "bottomM": 4,
+      "topM": 8.5,
+      "hex": "#e6e5e1",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "S",
+      "alongPct": 45,
+      "widthM": 6,
+      "bottomM": 0,
+      "topM": 14.5,
+      "hex": "#6c9fc0",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 76,
+      "widthM": 17,
+      "bottomM": 0.5,
+      "topM": 11,
+      "hex": "#e4e2dc",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "N",
+      "alongPct": 48,
+      "widthM": 3,
+      "bottomM": 0,
+      "topM": 22,
+      "hex": "#c9cbcc",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "N"
+  ],
+  "notes": "South front (bus loop): brown brick, cantilevered white box with blue ribbon glazing, curved glass stair bay over cafeteria doors, blank white panel wall to the east. North view: glazed curved bays and a tall white and brick shaft. E and W barely seen."
+}

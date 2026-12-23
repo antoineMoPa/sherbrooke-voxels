@@ -1,0 +1,65 @@
+{
+  "osmId": 803114056,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#8a5244",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#bdb8ae",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1,
+    "gapM": 1.3,
+    "heightM": 2.1,
+    "sillM": 0.7
+  },
+  "windowsBySide": {
+    "E": {
+      "style": "none",
+      "widthM": 0,
+      "gapM": 0,
+      "heightM": 0,
+      "sillM": 0
+    }
+  },
+  "frameHex": "#2a2624",
+  "storefront": {
+    "sides": [
+      "N"
+    ],
+    "heightM": 3.5,
+    "bandHex": "#a9a59d"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#7d5347"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#8c8b86"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "N",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 11.5,
+      "topM": 13.2,
+      "hex": "#8a5244",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "N",
+    "E"
+  ],
+  "notes": "Red-brick 1920s block: 7 bays of narrow windows with stone lintels on two upper floors, pilasters, stepped parapet, grey-framed glazed ground floor on King. East wall plain brick in the visible part. Single distant photo."
+}

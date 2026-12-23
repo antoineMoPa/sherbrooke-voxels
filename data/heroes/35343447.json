@@ -1,0 +1,46 @@
+{
+  "osmId": 35343447,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.6,
+  "wallHex": "#b0a996",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#77726a",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2.2,
+    "heightM": 2.2,
+    "sillM": 0.8
+  },
+  "windowsBySide": {
+    "N": {
+      "style": "curtain",
+      "widthM": 3,
+      "gapM": 1.5,
+      "heightM": 3,
+      "sillM": 0.2
+    }
+  },
+  "frameHex": "#2b2b2e",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#454546"
+  },
+  "features": [],
+  "seenSides": [
+    "E",
+    "S",
+    "N"
+  ],
+  "notes": "2100 King Ouest: 3-storey split-face light stone block, tall narrow dark windows (E/S, photo 1). North (King) side, seen from the 2050 photos, has full-height dark glass strips between stone piers and an arched central entrance. The distant building marked 2130 is another one. W unseen."
+}

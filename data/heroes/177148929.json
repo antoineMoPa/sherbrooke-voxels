@@ -1,0 +1,62 @@
+{
+ "osmId": 177148929,
+ "confidence": "medium",
+ "floors": 3,
+ "heightOverrideM": null,
+ "groundFloorM": 4,
+ "wallHex": "#7a3d32",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#2a2625",
+  "cornice": true,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 1.1,
+  "gapM": 1.8,
+  "heightM": 1.8,
+  "sillM": 0.8
+ },
+ "windowsBySide": {
+  "E": {
+   "style": "punched",
+   "widthM": 0.8,
+   "gapM": 2,
+   "heightM": 1.8,
+   "sillM": 0.8
+  }
+ },
+ "frameHex": "#2a2a2a",
+ "storefront": {
+  "sides": [
+   "N"
+  ],
+  "heightM": 4,
+  "bandHex": "#1f1d1d"
+ },
+ "parapet": null,
+ "roof": {
+  "form": "flat",
+  "hex": "#aaaaa6"
+ },
+ "features": [
+  {
+   "type": "balconies",
+   "side": "N",
+   "alongPct": 50,
+   "widthM": 11,
+   "bottomM": 4,
+   "topM": 5.2,
+   "hex": "#242222",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "N",
+  "E"
+ ],
+ "notes": "Three-storey dark red brick building with 'King Alexandre' sign, black storefront, second-floor black balcony, dark cornice, narrow windows on the alley (E) side and a black outside stair. Photos are backlit and behind dirty glass, so colours are estimated."
+}

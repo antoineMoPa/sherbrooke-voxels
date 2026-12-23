@@ -1,0 +1,121 @@
+{
+  "osmId": 178827260,
+  "confidence": "high",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 5.5,
+  "wallHex": "#99948c",
+  "wallBySide": {},
+  "base": {
+    "heightM": 2.5,
+    "hex": "#7f7b75"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#bdb8ae",
+    "cornice": true,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 1.8,
+    "heightM": 3,
+    "sillM": 1
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e6e0",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "mansard",
+    "hex": "#6f8c80"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 13,
+      "bottomM": 0,
+      "topM": 23,
+      "hex": "#99948c",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 9,
+      "bottomM": 23,
+      "topM": 29,
+      "hex": "#6f8c80",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 11,
+      "bottomM": 2.5,
+      "topM": 9,
+      "hex": "#aaa59c",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 12,
+      "bottomM": 9,
+      "topM": 10.5,
+      "hex": "#aaa59c",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 7,
+      "widthM": 9,
+      "bottomM": 0,
+      "topM": 21,
+      "hex": "#7f968a",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 93,
+      "widthM": 9,
+      "bottomM": 0,
+      "topM": 21,
+      "hex": "#7f968a",
+      "glows": false
+    },
+    {
+      "type": "chimney",
+      "side": "E",
+      "alongPct": 39,
+      "widthM": 1.5,
+      "bottomM": 18,
+      "topM": 28,
+      "hex": "#5c5955",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 11,
+      "bottomM": 14,
+      "topM": 17,
+      "hex": "#aaa59c",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "E",
+    "N"
+  ],
+  "notes": "Hôtel de Ville: grey granite, pale stone quoins, arched windows, raised basement, two main storeys, copper-green mansards. Central pavilion with dome and columned portico faces E (park); tall end pavilions. Commons C1 sees E, C2 sees E+N. W and S unseen. Roll says 4 floors (basement and attic counted)."
+}

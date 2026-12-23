@@ -1,0 +1,63 @@
+{
+  "osmId": 261791996,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 5.5,
+  "wallHex": "#d6d6d0",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1,
+    "hex": "#9ea5aa"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#34373b",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.0,
+    "gapM": 1.3,
+    "heightM": 2.2,
+    "sillM": 2.0
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3d41",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1.8,
+    "hex": "#34373b"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#9c9b95"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "W",
+      "alongPct": 68,
+      "widthM": 8,
+      "bottomM": 5.2,
+      "topM": 7.2,
+      "hex": "#34373b",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "W",
+      "alongPct": 68,
+      "widthM": 5,
+      "bottomM": 0,
+      "topM": 2,
+      "hex": "#8f969c",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Kinatex clinic: white painted brick, raised ground floor reached by grey stairs, row of narrow dark windows, deep ribbed charcoal metal fascia around the top. Only the W street front seen, clipped at right. Photo 2 shows trees, not the building."
+}

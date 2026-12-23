@@ -1,0 +1,34 @@
+{
+  "osmId": 815731381,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#8a4a3c",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4ca",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.3,
+    "gapM": 1.8,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e6e0",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8f8f8c"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not identified. Photos on Malouin show 3-storey brick blocks across rue Garant, which conflicts with this 2-storey, 6 m building (roll, lidar), so they are other buildings. Only the flat grey roof is seen, from the aerial."
+}

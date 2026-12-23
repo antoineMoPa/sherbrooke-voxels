@@ -1,0 +1,103 @@
+{
+ "osmId": 393899553,
+ "confidence": "medium",
+ "floors": 1,
+ "heightOverrideM": null,
+ "groundFloorM": 5,
+ "wallHex": "#bd7f5c",
+ "wallBySide": {},
+ "base": {
+  "heightM": 1,
+  "hex": "#b5afa3"
+ },
+ "upper": null,
+ "trim": {
+  "hex": "#33363a",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 5,
+  "gapM": 3,
+  "heightM": 3.4,
+  "sillM": 0.9
+ },
+ "windowsBySide": {},
+ "frameHex": "#d9dcdc",
+ "storefront": null,
+ "parapet": {
+  "heightM": 1,
+  "hex": "#4a4d51"
+ },
+ "roof": {
+  "form": "flat",
+  "hex": "#8f8f8a"
+ },
+ "features": [
+  {
+   "type": "canopy",
+   "side": "S",
+   "alongPct": 94,
+   "widthM": 5,
+   "bottomM": 4,
+   "topM": 5.2,
+   "hex": "#2b2d30",
+   "glows": false
+  },
+  {
+   "type": "canopy",
+   "side": "S",
+   "alongPct": 80,
+   "widthM": 5,
+   "bottomM": 4,
+   "topM": 5.2,
+   "hex": "#2b2d30",
+   "glows": false
+  },
+  {
+   "type": "canopy",
+   "side": "S",
+   "alongPct": 66,
+   "widthM": 5,
+   "bottomM": 4,
+   "topM": 5.2,
+   "hex": "#2b2d30",
+   "glows": false
+  },
+  {
+   "type": "canopy",
+   "side": "S",
+   "alongPct": 53,
+   "widthM": 5,
+   "bottomM": 4,
+   "topM": 5.2,
+   "hex": "#2b2d30",
+   "glows": false
+  },
+  {
+   "type": "tower",
+   "side": "S",
+   "alongPct": 42,
+   "widthM": 7,
+   "bottomM": 0,
+   "topM": 7,
+   "hex": "#dfe3e2",
+   "glows": false
+  },
+  {
+   "type": "sign",
+   "side": "S",
+   "alongPct": 47,
+   "widthM": 2,
+   "bottomM": 3,
+   "topM": 5,
+   "hex": "#f1f1ee",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "S"
+ ],
+ "notes": "Biblairie GGC: orange-tan brick, large white-framed glazed bays, aggregate concrete plinth, dark fascia with projecting black box awnings, curved white glazed entrance further west. Only the south front seen (photo 1); photo 2 is blocked by a truck. Box positions approximate."
+}

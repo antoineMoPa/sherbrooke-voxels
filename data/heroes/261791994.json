@@ -1,0 +1,34 @@
+{
+  "osmId": 261791994,
+  "confidence": "low",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#b8aa98",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e0dcd2",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 2,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3a3a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "hip",
+    "hex": "#4c4038"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Not visible in any street photo (they show houses, a CHUS sign and the street), so wall, trim and windows are neutral placeholders. Only the roof comes from evidence: brown pitched hip roofs on the 2023 aerial. Roll says 2 floors, but lidar (eave 2.6 m, max 6.3 m) fits 1 storey above ground; second may be a basement."
+}

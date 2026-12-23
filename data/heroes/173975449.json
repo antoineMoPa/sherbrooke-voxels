@@ -1,0 +1,80 @@
+{
+  "osmId": 173975449,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#a5503b",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#a8393a",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.8,
+    "gapM": 2.2,
+    "heightM": 1.8,
+    "sillM": 1.2
+  },
+  "windowsBySide": {},
+  "frameHex": "#e6e4dc",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1.5,
+    "hex": "#a8393a"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#9a9a96"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 28,
+      "widthM": 11,
+      "bottomM": 3,
+      "topM": 4.2,
+      "hex": "#232325",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "S",
+      "alongPct": 25,
+      "widthM": 5,
+      "bottomM": 5,
+      "topM": 10,
+      "hex": "#a8443a",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 25,
+      "widthM": 3.5,
+      "bottomM": 6,
+      "topM": 8.5,
+      "hex": "#f0ece6",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 65,
+      "widthM": 4,
+      "bottomM": 4.5,
+      "topM": 6,
+      "hex": "#c8505a",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "One-storey red brick restaurant with tall red parapet, Coca-Cola signs, black awning terrace toward the west and a curved sign pediment; grey block retaining wall at the sidewalk. Matched by camera bearings. OSM says office and lidar 12 m is taller than the facade suggests (about 9 m). E, N, W unseen."
+}

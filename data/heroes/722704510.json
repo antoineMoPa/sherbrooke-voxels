@@ -1,0 +1,90 @@
+{
+  "osmId": 722704510,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#c4c5c2",
+  "wallBySide": {
+    "S": "#b9603f"
+  },
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#4a4a4d",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 1,
+    "heightM": 2,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e8e6",
+  "storefront": {
+    "sides": [
+      "S",
+      "E"
+    ],
+    "heightM": 3,
+    "bandHex": "#c4c5c2"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#4a4a4d"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#8f8e8a"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 4,
+      "bottomM": 0,
+      "topM": 6,
+      "hex": "#b9603f",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 3,
+      "topM": 4,
+      "hex": "#d8d5d0",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 3,
+      "widthM": 2,
+      "bottomM": 0,
+      "topM": 5,
+      "hex": "#b9603f",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 97,
+      "widthM": 2,
+      "bottomM": 0,
+      "topM": 5,
+      "hex": "#b9603f",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Seen from King across the parking lot: one-storey strip mall, light grey ribbed siding with orange brick piers and end blocks, dark grey caps, large white-framed glazing. Proxi sign on the south end. Identification from position relative to the parking lot and the brick building with the arched window; cars hide the lower walls."
+}

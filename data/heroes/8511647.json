@@ -1,0 +1,78 @@
+{
+  "osmId": 8511647,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#4a4644",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#3a3836",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 0.7,
+    "gapM": 3,
+    "heightM": 4,
+    "sillM": 0.5
+  },
+  "windowsBySide": {},
+  "frameHex": "#2a2c2d",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8a8a88"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 63,
+      "widthM": 21,
+      "bottomM": 0,
+      "topM": 5,
+      "hex": "#d2d3d2",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 45,
+      "widthM": 12,
+      "bottomM": 5,
+      "topM": 9,
+      "hex": "#b9bfbf",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 80,
+      "widthM": 15,
+      "bottomM": 5,
+      "topM": 9.4,
+      "hex": "#3f6258",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "N",
+      "alongPct": 88,
+      "widthM": 9,
+      "bottomM": 5.3,
+      "topM": 8,
+      "hex": "#b7c532",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "N",
+    "W"
+  ],
+  "notes": "Arts centre CASJB: dark charcoal metal boxes, cantilever at NE, slit windows, pale lower wall and green glass box with lime CASJB letters on N (panels as signs). Winter Commons photo, side deduced from aerial; W only a sliver, E and S unseen. 2023 aerial shows works on the north lot: the footprint extension is newer than the photo, unseen, and lidar (median 3.2) likely misses it."
+}

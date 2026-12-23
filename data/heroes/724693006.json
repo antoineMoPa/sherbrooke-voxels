@@ -1,0 +1,82 @@
+{
+  "osmId": 724693006,
+  "confidence": "high",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#9c8d74",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2.5,
+    "heightM": 1.4,
+    "sillM": 1
+  },
+  "windowsBySide": {
+    "E": {
+      "style": "none",
+      "widthM": 0,
+      "gapM": 0,
+      "heightM": 0,
+      "sillM": 0
+    }
+  },
+  "frameHex": "#4a4d50",
+  "storefront": {
+    "sides": [
+      "S"
+    ],
+    "heightM": 3,
+    "bandHex": "#737b83"
+  },
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#aaa8a2"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 13,
+      "bottomM": 3,
+      "topM": 4.3,
+      "hex": "#737b83",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 1,
+      "topM": 3.6,
+      "hex": "#ece8da",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 12,
+      "widthM": 2,
+      "bottomM": 1,
+      "topM": 3,
+      "hex": "#ece8da",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Rita Fleuriste, 1255 King: one storey of taupe-beige masonry, large shop windows and a projecting grey metal fascia on S, blank E wall with a big round cream sign. Stone planter wall in front not modelled. Photo 2 shows the neighbour (1273), not this building. N and W unseen; their windows are placeholders."
+}

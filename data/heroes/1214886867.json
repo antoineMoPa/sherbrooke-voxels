@@ -1,0 +1,88 @@
+{
+  "osmId": 1214886867,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#e3e5e6",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#c22f38",
+    "cornice": false,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "curtain",
+    "widthM": 3,
+    "gapM": 0.4,
+    "heightM": 2.6,
+    "sillM": 0.6
+  },
+  "windowsBySide": {},
+  "frameHex": "#8d989c",
+  "storefront": {
+    "sides": [
+      "S",
+      "E"
+    ],
+    "heightM": 4,
+    "bandHex": "#e8eaea"
+  },
+  "parapet": {
+    "heightM": 0.5,
+    "hex": "#e3e5e6"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a4a5a0"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "E",
+      "alongPct": 8,
+      "widthM": 5,
+      "bottomM": 0,
+      "topM": 10,
+      "hex": "#e6e8ea",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 8,
+      "widthM": 3,
+      "bottomM": 5,
+      "topM": 9,
+      "hex": "#c22f38",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 60,
+      "widthM": 6,
+      "bottomM": 4,
+      "topM": 5,
+      "hex": "#c22f38",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 15,
+      "widthM": 8,
+      "bottomM": 3.5,
+      "topM": 4.5,
+      "hex": "#e8eaea",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Toyota Sherbrooke, 2059 King. White panels, red stripe between floors, glazed curtain walls, white logo tower near the SE corner. Its own-labelled photos lag about 30 m; the facades were read from photo 3 and from the photos of 722815700 across Fraser. Tower position along the face is estimated. North and west not seen."
+}

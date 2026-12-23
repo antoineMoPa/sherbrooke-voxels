@@ -1,0 +1,68 @@
+{
+  "osmId": 189854228,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#d6d0c0",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#e0dbcd",
+    "cornice": true,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "ribbon",
+    "widthM": 9,
+    "gapM": 0.6,
+    "heightM": 2.2,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#2a2826",
+  "storefront": {
+    "sides": [
+      "S",
+      "E"
+    ],
+    "heightM": 7,
+    "bandHex": "#d6d0c0"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#4d3830"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#5b574e"
+  },
+  "features": [
+    {
+      "type": "columns",
+      "side": "S",
+      "alongPct": 55,
+      "widthM": 50,
+      "bottomM": 0,
+      "topM": 8,
+      "hex": "#d6d0c0",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 60,
+      "widthM": 14,
+      "bottomM": 3.5,
+      "topM": 5,
+      "hex": "#c4bfb0",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "375 King, courthouse/federal block. Cream stone: two-storey dark glazed base behind tall piers, overhanging upper band with dark ribbon windows, brown roof fascia, boxy concrete entrance canopy. Narrow vertical slit windows near the SE corner. Roll says 4 floors; photos show 3 window levels. North and west unseen."
+}

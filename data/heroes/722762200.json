@@ -1,0 +1,56 @@
+{
+  "osmId": 722762200,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": 10.4,
+  "groundFloorM": 4,
+  "wallHex": "#d96f4e",
+  "wallBySide": {},
+  "base": null,
+  "upper": {
+    "fromFloor": 3,
+    "hex": "#a89f8d"
+  },
+  "trim": {
+    "hex": "#55565a",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.6,
+    "gapM": 2.0,
+    "heightM": 1.6,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#2e2f31",
+  "storefront": {
+    "sides": [
+      "S"
+    ],
+    "heightM": 3,
+    "bandHex": null
+  },
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#9a9a95"
+  },
+  "features": [
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 70,
+      "widthM": 4,
+      "bottomM": 3.3,
+      "topM": 4.7,
+      "hex": "#6f6154",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Door reads 1603: orange panel cladding, dark-framed windows, glazed shop, wooden sign with gooseneck lamps. Photo shows a grey/beige third storey, but lidar (7.2 m) and roll say two: likely a later addition; 10.4 m = 4 + 2 x 3.2. Facade perspective indicates the S (King) face. Bus hides its left part. Roof line and E side unseen."
+}

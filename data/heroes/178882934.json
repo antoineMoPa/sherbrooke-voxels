@@ -1,0 +1,76 @@
+{
+  "osmId": 178882934,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#a8462f",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#c23b32",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.8,
+    "gapM": 0.8,
+    "heightM": 2,
+    "sillM": 0.7
+  },
+  "windowsBySide": {},
+  "frameHex": "#222224",
+  "storefront": {
+    "sides": [
+      "S"
+    ],
+    "heightM": 3,
+    "bandHex": "#1f1f22"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#a8462f"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#8f8f8c"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "S",
+      "alongPct": 75,
+      "widthM": 6,
+      "bottomM": 4,
+      "topM": 7,
+      "hex": "#a8462f",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 75,
+      "widthM": 4,
+      "bottomM": 4.5,
+      "topM": 6.5,
+      "hex": "#f4efe6",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 17,
+      "bottomM": 2.8,
+      "topM": 3.8,
+      "hex": "#1c1c1f",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Chez Louis: photo 1 shows the King front with black awning over a glazed terrace, red-orange curved pediment with white script sign, on a grey block retaining wall. East end of the front is cut off. Photo 2 shows other buildings."
+}

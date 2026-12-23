@@ -1,0 +1,60 @@
+{
+  "osmId": 724806966,
+  "confidence": "medium",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.5,
+  "wallHex": "#b4593b",
+  "wallBySide": {},
+  "base": {
+    "heightM": 3.5,
+    "hex": "#c6c3b6"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#d8d0b8",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.8,
+    "gapM": 1.8,
+    "heightM": 1.6,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#232426",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#565759"
+  },
+  "features": [
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 55,
+      "widthM": 13,
+      "bottomM": 3.5,
+      "topM": 4,
+      "hex": "#6d6e6a",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 70,
+      "widthM": 2,
+      "bottomM": 1.8,
+      "topM": 2.8,
+      "hex": "#d8d6b8",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Orange brick over grey stone ground floor with chiropractic clinic, photo 1 right (web listing: 1191 King O, next to roll address 1189). Dark red Phildar building in photos 1-2 is the western neighbour. Top floor is cut off; 3 floors from the roll."
+}

@@ -1,0 +1,89 @@
+{
+  "osmId": 178788174,
+  "confidence": "high",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 9,
+  "wallHex": "#8a5347",
+  "wallBySide": {},
+  "base": {
+    "heightM": 2,
+    "hex": "#77746c"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#eeece6",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.8,
+    "gapM": 3.6,
+    "heightM": 6.5,
+    "sillM": 3
+  },
+  "windowsBySide": {
+    "W": {
+      "style": "none",
+      "widthM": 0,
+      "gapM": 0,
+      "heightM": 0,
+      "sillM": 0
+    }
+  },
+  "frameHex": "#f0efea",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#63655f"
+  },
+  "features": [
+    {
+      "type": "columns",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 6,
+      "bottomM": 1.5,
+      "topM": 9.5,
+      "hex": "#f4f3ee",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 6,
+      "bottomM": 11,
+      "topM": 20,
+      "hex": "#eeede8",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 20,
+      "topM": 29,
+      "hex": "#e6e8ea",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 17,
+      "bottomM": 11.5,
+      "topM": 14.5,
+      "hex": "#8a5347",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "N"
+  ],
+  "notes": "Plymouth-Trinity church: dark red brick, white entablature and pediment, two fluted columns in a recessed porch, white three-stage steeple, fieldstone basement, one row of tall windows. Side photo is N: the low annex at its far end must be the rear, since the street is at the front. Lidar max 21.9 m likely misses the spire tip."
+}

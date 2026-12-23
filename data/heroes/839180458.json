@@ -1,0 +1,34 @@
+{
+  "osmId": 839180458,
+  "confidence": "low",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#b59a86",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4ca",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.3,
+    "gapM": 1.8,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e6e0",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#5e4e45"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "The only street photo shows the road and fields, no building. Brown pitched roof seen in the aerial only. Wall colour is a placeholder."
+}

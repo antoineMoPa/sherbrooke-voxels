@@ -1,0 +1,34 @@
+{
+ "osmId": 722762191,
+ "confidence": "low",
+ "floors": 1,
+ "heightOverrideM": null,
+ "groundFloorM": 4,
+ "wallHex": "#a8917c",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#d8d4cc",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 1.4,
+  "gapM": 2,
+  "heightM": 1.4,
+  "sillM": 1
+ },
+ "windowsBySide": {},
+ "frameHex": "#e4e2dc",
+ "storefront": null,
+ "parapet": null,
+ "roof": {
+  "form": "hip",
+  "hex": "#54453e"
+ },
+ "features": [],
+ "seenSides": [],
+ "notes": "Target not visible: all three photos show the Terrasses Jacques-Cartier pylon and neighbouring flat-roofed commercial buildings, not this U-shaped, brown hip-roofed building. Only roof form and colour come from the aerial; wall colour and windows are neutral placeholders."
+}

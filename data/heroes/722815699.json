@@ -1,0 +1,70 @@
+{
+ "osmId": 722815699,
+ "confidence": "high",
+ "floors": 1,
+ "heightOverrideM": null,
+ "groundFloorM": 5,
+ "wallHex": "#e6e7e6",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#e6e7e6",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 3.5,
+  "gapM": 3,
+  "heightM": 2.4,
+  "sillM": 0.6
+ },
+ "windowsBySide": {},
+ "frameHex": "#4a4f55",
+ "storefront": null,
+ "parapet": {
+  "heightM": 1,
+  "hex": "#eeefee"
+ },
+ "roof": {
+  "form": "flat",
+  "hex": "#62645f"
+ },
+ "features": [
+  {
+   "type": "canopy",
+   "side": "S",
+   "alongPct": 25,
+   "widthM": 20,
+   "bottomM": 3.4,
+   "topM": 3.9,
+   "hex": "#b3262e",
+   "glows": false
+  },
+  {
+   "type": "sign",
+   "side": "S",
+   "alongPct": 28,
+   "widthM": 11,
+   "bottomM": 4,
+   "topM": 4.8,
+   "hex": "#2d2f33",
+   "glows": false
+  },
+  {
+   "type": "sign",
+   "side": "S",
+   "alongPct": 6,
+   "widthM": 4,
+   "bottomM": 4,
+   "topM": 4.8,
+   "hex": "#c4272f",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "S"
+ ],
+ "notes": "Toyota used-car showroom (1975 King): white panels, west portion with raised white fascia, red stripe, dark lettering 'V\u00e9hicules d'occasion' and glazed front; plainer white wall to the east. East side unseen. The IRIS pylon sign in front is freestanding, not part of the building."
+}

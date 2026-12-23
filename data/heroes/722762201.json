@@ -1,0 +1,34 @@
+{
+  "osmId": 722762201,
+  "confidence": "low",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#b0a89c",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d4cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2,
+    "gapM": 2,
+    "heightM": 1.8,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e8e4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#b4b3ae"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "1405 King. No photo identifiably shows this flat-roofed 14 x 24 m block: photo 1 and 2 show the Phở Lộc terrace and a gabled green house, which do not match the footprint; photo 3 shows the brick pub across King. Only the aerial roof is observed; wall and windows are neutral placeholders."
+}

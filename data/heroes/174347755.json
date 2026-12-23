@@ -1,0 +1,61 @@
+{
+  "osmId": 174347755,
+  "confidence": "medium",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 5,
+  "wallHex": "#e6e6e3",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#c8252c",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "none",
+    "widthM": 0,
+    "gapM": 0,
+    "heightM": 0,
+    "sillM": 0
+  },
+  "windowsBySide": {},
+  "frameHex": "#e6e6e3",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#d2262d"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#d9dbd9"
+  },
+  "features": [
+    {
+      "type": "columns",
+      "side": "S",
+      "alongPct": 50,
+      "widthM": 24,
+      "bottomM": 0,
+      "topM": 4.4,
+      "hex": "#e6e6e3",
+      "glows": false
+    },
+    {
+      "type": "columns",
+      "side": "N",
+      "alongPct": 50,
+      "widthM": 24,
+      "bottomM": 0,
+      "topM": 4.4,
+      "hex": "#e6e6e3",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Esso gas station canopy, not a walled building: open underneath on columns, white with a red fascia. Should be rendered hollow. The Esso / Tim Hortons price pylon stands beside it and is not included. The tall tan Pharmaprix block behind is a different building."
+}

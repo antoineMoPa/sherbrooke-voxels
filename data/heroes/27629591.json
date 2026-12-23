@@ -1,0 +1,120 @@
+{
+  "osmId": 27629591,
+  "confidence": "high",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#a9503a",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1.5,
+    "hex": "#98968f"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#d8d5cc",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 2,
+    "heightM": 2.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#ecebe6",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "mansard",
+    "hex": "#53565c"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 5,
+      "widthM": 5,
+      "bottomM": 0,
+      "topM": 14,
+      "hex": "#a9503a",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "W",
+      "alongPct": 5,
+      "widthM": 5,
+      "bottomM": 14,
+      "topM": 20,
+      "hex": "#53565c",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 18,
+      "widthM": 6,
+      "bottomM": 10,
+      "topM": 16,
+      "hex": "#a9503a",
+      "glows": false
+    },
+    {
+      "type": "dormers",
+      "side": "W",
+      "alongPct": 39,
+      "widthM": 13,
+      "bottomM": 10.5,
+      "topM": 13,
+      "hex": "#ecebe6",
+      "glows": false
+    },
+    {
+      "type": "tower",
+      "side": "W",
+      "alongPct": 62,
+      "widthM": 6,
+      "bottomM": 0,
+      "topM": 23,
+      "hex": "#a9503a",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "W",
+      "alongPct": 62,
+      "widthM": 5,
+      "bottomM": 23,
+      "topM": 32,
+      "hex": "#464951",
+      "glows": false
+    },
+    {
+      "type": "dormers",
+      "side": "W",
+      "alongPct": 76,
+      "widthM": 8,
+      "bottomM": 10.5,
+      "topM": 13,
+      "hex": "#ecebe6",
+      "glows": false
+    },
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 91,
+      "widthM": 9,
+      "bottomM": 11,
+      "topM": 16,
+      "hex": "#a9503a",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "NW front (W) from two Commons photos: red brick on a raised grey basement, grey stone trim, two tall storeys under a slate mansard with white dormers, turret at NE end, central pinnacled tower, gable pavilion at SW. Other sides unseen. Feature heights are photo estimates."
+}

@@ -1,0 +1,45 @@
+{
+  "osmId": 729143762,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#77746f",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#3c3e42",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 1.8,
+    "heightM": 1.7,
+    "sillM": 0.8
+  },
+  "windowsBySide": {},
+  "frameHex": "#2b2b2b",
+  "storefront": {
+    "sides": [
+      "N"
+    ],
+    "heightM": 3,
+    "bandHex": "#4f8fc4"
+  },
+  "parapet": {
+    "heightM": 1.5,
+    "hex": "#3a3c40"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#a8a8a4"
+  },
+  "features": [],
+  "seenSides": [
+    "N"
+  ],
+  "notes": "Corner King/Glacière: grey 2-storey commercial block with dark slanted fascia, shopfronts with a blue sign band, and a glazed bay at the west end. Seen from the east at a distance; east face barely visible."
+}

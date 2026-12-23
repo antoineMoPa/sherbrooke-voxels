@@ -1,0 +1,39 @@
+{
+  "osmId": 722762193,
+  "confidence": "low",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#8f4a38",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#33312f",
+    "cornice": true,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 3,
+    "heightM": 1.6,
+    "sillM": 1
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3a3a",
+  "storefront": null,
+  "parapet": {
+    "heightM": 1,
+    "hex": "#33312f"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#4a4a4a"
+  },
+  "features": [],
+  "seenSides": [
+    "E"
+  ],
+  "notes": "Only a distant view of the east wall behind the SQDC pylon: low red brick with a dark roof edge. The south front is hidden by a tanker truck. The tall brick block with the arched window and lettering is the neighbour to the west, not this bar. Window sizes are placeholders."
+}

@@ -1,0 +1,57 @@
+{
+ "osmId": 836203349,
+ "confidence": "medium",
+ "floors": 2,
+ "heightOverrideM": null,
+ "groundFloorM": 3.2,
+ "wallHex": "#9c5645",
+ "wallBySide": {},
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#eceae4",
+  "cornice": true,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 1.2,
+  "gapM": 1.8,
+  "heightM": 1.5,
+  "sillM": 0.8
+ },
+ "windowsBySide": {},
+ "frameHex": "#ecebe6",
+ "storefront": null,
+ "parapet": null,
+ "roof": {
+  "form": "gable",
+  "hex": "#6f6e6a"
+ },
+ "features": [
+  {
+   "type": "porch",
+   "side": "W",
+   "alongPct": 65,
+   "widthM": 6,
+   "bottomM": 0,
+   "topM": 3,
+   "hex": "#eceae4",
+   "glows": false
+  },
+  {
+   "type": "balconies",
+   "side": "W",
+   "alongPct": 75,
+   "widthM": 5,
+   "bottomM": 3,
+   "topM": 6,
+   "hex": "#eceae4",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "W"
+ ],
+ "notes": "312 Bowen: red-brown brick, white galleries with railings and stairs, white eaves, pale greenish-beige cladding on the right part, set on a block retaining wall above the street. Identified as the near building at right of photo 1; spruce and cedars hide much of it. Photo 2 shows other buildings."
+}

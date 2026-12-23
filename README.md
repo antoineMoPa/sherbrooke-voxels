@@ -1,0 +1,76 @@
+# sherbrooke-voxels
+
+This is an isometric voxel map of Sherbrooke on a winter night.
+
+- The map covers 9.2 × 8.2 km, from the Carrefour to Bishop's University and Fleurimont.
+- The ground uses 2 m voxels, houses 0.5 m, big buildings 1 m.
+
+![Sherbrooke at night](docs/night.jpg)
+![Homes in Fleurimont, by day](docs/homes.jpg)
+
+```
+npm install
+npm run dev          # http://localhost:5187
+npm test             # mesher + checks against real-world facts
+npm run data:fetch   # re-download raw data (~500 MB, git-ignored)
+npm run data:build   # raw data -> public/data (29 MB, about 90 s)
+```
+
+Drag to pan, scroll to zoom, `Q`/`E` to rotate. Deep links: `?place=croix&time=0.5&zoom=10&quarter=1`.
+
+## What comes from data
+
+| Layer | Source |
+|---|---|
+| Ground, roofs, trees | NRCan HRDEM 1 m lidar mosaic (terrain and surface models) |
+| Streets, footprints, water, bridges, dams | OpenStreetMap, 23 Dec 2026 |
+| Floor counts | Québec property assessment roll 2026, reduced by `pipeline/extractRoll.py` (no addresses, no owners) |
+| Ice, open water, conifers | Sentinel-2, 6 Feb 2024. Ice: visible brightness > 0.08. Conifer: NDVI > 0.25 |
+| Mont Bellevue cross | Lidar: 34 m tall, 17 m arms, east-west. OSM says 33.5 m |
+| Morning sun and shadows | Computed for 23 December, 9:30 solar time |
+
+## Buildings
+
+| Step | What the pipeline does |
+|---|---|
+| Position | Slides each OSM footprint up to 5 m, to where the lidar height drops most sharply |
+| Direction | Turns each building's voxel grid to its own walls. Houses under 700 m² then follow their street if the two differ by less than 7° |
+| Roof | Fits a flat, gable or hip roof to the lidar and ignores branches above it. Big buildings keep their measured levels |
+| Hidden roofs | Uses the roll's floor count where trees cover the whole roof (780 houses) |
+| Trees | Finds one tree per lidar peak. Bare trees get a trunk and limbs, so houses stay visible |
+| 54 detailed buildings | Sonnet agents read photos and wrote colours, windows and features to `data/heroes`; the lidar keeps control of the shape |
+
+- We budgeted 60 detailed buildings. Agents examined 89 and rejected 35, because no photo showed them clearly.
+- `pipeline/heroes/ESTIMATOR.md` holds the agents' brief.
+- To pick new candidates, `selectHeroes.ts` needs a Panoramax photo list in `data/raw/panoramax/index.json`.
+
+## Night lighting
+
+We used photos as references only. The repo contains none.
+
+| Landmark | Look | Evidence |
+|---|---|---|
+| Mont Bellevue cross | Red neon outline, dark oval | Commons photo, 20 Dec 2022 (the oval was green in 2006) |
+| Mena'sen cross | White, 15 m | Commons photo, 2010; waymarking.com |
+| Abénaquis dam | Falls cycle green → red, blue → violet; red and blue footbridge | La Tribune, 19 Dec 2009; Commons photo, 2019 |
+| Grandes-Fourches bridge | Amber curved lamps, white arches | EXP photos, 2025 |
+| Cycle bridge beside it | Red truss | EXP photos, 2025 |
+| City hall, cathedral | Amber, cool white | EXP photos, 2025; Commons photo, 2007 |
+| Holiday lights | Wellington N/S, Alexandre, two bridges, big tree | City release, 13 Nov 2026 |
+
+## What is estimated
+
+- Wall colours follow the building type (except on the 54 detailed buildings). Lit windows are estimates too.
+- On detailed buildings, sides that no photo shows repeat the visible façade.
+- Tree limbs are estimates, and so are trunk positions within a few metres. The lidar gives height and crown position.
+- We scaled the total height of the Monument aux Braves (9.3 m) from photos, using two measured lengths.
+- OSM maps only 511 street lamps. The pipeline adds the rest at regular spacing along streets and ski runs.
+- The Frontenac and Paton dams get white light. The 2009 La Tribune article says the gorge dams have lights but gives no colour for these two.
+- We read the Grandes-Fourches width (20 m) and arch curve off photos. The lidar predates this bridge.
+- The height of the big holiday tree is an estimate.
+- The pipeline draws 130 buildings without lidar, tag or floor count 2 m tall.
+- The pipeline flattens the upper Mont Bellevue cross to one plane so its neon stays readable.
+
+## Attribution
+
+[DATA-LICENSE.md](DATA-LICENSE.md) lists the sources and licences.

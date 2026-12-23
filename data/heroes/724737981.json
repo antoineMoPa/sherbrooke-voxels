@@ -1,0 +1,34 @@
+{
+  "osmId": 724737981,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.5,
+  "wallHex": "#a08470",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#d8d2c6",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.5,
+    "gapM": 2,
+    "heightM": 1.3,
+    "sillM": 1
+  },
+  "windowsBySide": {},
+  "frameHex": "#3a3a3a",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#57473c"
+  },
+  "features": [],
+  "seenSides": [],
+  "notes": "Street photos do not show this building: they look past the intersection at a grey commercial block elsewhere. Wall, trim and windows are neutral placeholders. Evidence only for the brown pitched roof with a lengthwise ridge (aerial) and 3 floors (roll, consistent with lidar)."
+}

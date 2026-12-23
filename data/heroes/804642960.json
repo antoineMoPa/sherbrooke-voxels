@@ -1,0 +1,49 @@
+{
+  "osmId": 804642960,
+  "confidence": "low",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 4.5,
+  "wallHex": "#c2c2bd",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1.5,
+    "hex": "#7d423a"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#d8d6cc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "none",
+    "widthM": 0,
+    "gapM": 0,
+    "heightM": 0,
+    "sillM": 0
+  },
+  "windowsBySide": {},
+  "frameHex": "#4a4a48",
+  "storefront": {
+    "sides": [
+      "S",
+      "W"
+    ],
+    "heightM": 3,
+    "bandHex": "#d8d4c6"
+  },
+  "parapet": {
+    "heightM": 1,
+    "hex": "#b9b8b2"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#85857f"
+  },
+  "features": [],
+  "seenSides": [
+    "W"
+  ],
+  "notes": "Terrasses Jacques-Cartier strip mall. Only a distant grey wall with dark red lower part shows behind the freestanding pylon sign; it may not be this footprint. Storefronts on the parking sides are inferred from the aerial canopy strip and parking."
+}

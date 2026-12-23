@@ -1,0 +1,47 @@
+{
+  "osmId": 834263319,
+  "confidence": "low",
+  "floors": 3,
+  "heightOverrideM": null,
+  "groundFloorM": 3.2,
+  "wallHex": "#d9c68e",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#eeeae0",
+    "cornice": false,
+    "floorBands": true
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 1.8,
+    "heightM": 1.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#e8e8e4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#3f4144"
+  },
+  "features": [
+    {
+      "type": "balconies",
+      "side": "N",
+      "alongPct": 50,
+      "widthM": 14,
+      "bottomM": 3,
+      "topM": 9,
+      "hex": "#eeeae0",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "N"
+  ],
+  "notes": "50 rue Hall. Trees hide most of it. Photos 1 and 2 show a slice of a pale yellow 3-level block with white balconies down the street, taken to be this one. Dark roof from aerial. Photo 3 shows no building. Window sizes are estimates; W, S and E unseen."
+}

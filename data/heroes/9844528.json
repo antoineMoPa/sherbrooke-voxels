@@ -1,0 +1,61 @@
+{
+ "osmId": 9844528,
+ "confidence": "medium",
+ "floors": 2,
+ "heightOverrideM": null,
+ "groundFloorM": 5.5,
+ "wallHex": "#6f625c",
+ "wallBySide": {
+  "E": "#86837e"
+ },
+ "base": null,
+ "upper": null,
+ "trim": {
+  "hex": "#3a3c40",
+  "cornice": false,
+  "floorBands": false
+ },
+ "windows": {
+  "style": "punched",
+  "widthM": 3,
+  "gapM": 3.5,
+  "heightM": 5,
+  "sillM": 0.3
+ },
+ "windowsBySide": {
+  "E": {
+   "style": "none",
+   "widthM": 0,
+   "gapM": 0,
+   "heightM": 0,
+   "sillM": 0
+  }
+ },
+ "frameHex": "#26303a",
+ "storefront": null,
+ "parapet": {
+  "heightM": 0.5,
+  "hex": "#3a3c40"
+ },
+ "roof": {
+  "form": "flat",
+  "hex": "#9c9c98"
+ },
+ "features": [
+  {
+   "type": "sign",
+   "side": "N",
+   "alongPct": 25,
+   "widthM": 4,
+   "bottomM": 1,
+   "topM": 10,
+   "hex": "#e8e8e6",
+   "glows": false
+  }
+ ],
+ "seenSides": [
+  "N",
+  "E"
+ ],
+ "notes": "No. 2144 office block: dark brown-grey masonry piers with full-height dark glass strips on King (N), white tenant sign panel. Only a sliver of the grey ribbed E wall shows, blank. Window rhythm and sign position estimated from an oblique view. Floors from roll."
+}

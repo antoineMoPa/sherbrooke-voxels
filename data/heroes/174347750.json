@@ -1,0 +1,101 @@
+{
+  "osmId": 174347750,
+  "confidence": "medium",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#c0a06c",
+  "wallBySide": {
+    "S": "#8a8272"
+  },
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#8f8f8c",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 2.2,
+    "gapM": 2.5,
+    "heightM": 1.6,
+    "sillM": 0.9
+  },
+  "windowsBySide": {
+    "S": {
+      "style": "ribbon",
+      "widthM": 10,
+      "gapM": 1,
+      "heightM": 2.2,
+      "sillM": 0.8
+    }
+  },
+  "frameHex": "#4a4e52",
+  "storefront": null,
+  "parapet": {
+    "heightM": 0.5,
+    "hex": "#3a3c3f"
+  },
+  "roof": {
+    "form": "flat",
+    "hex": "#9b9b97"
+  },
+  "features": [
+    {
+      "type": "tower",
+      "side": "S",
+      "alongPct": 30,
+      "widthM": 7,
+      "bottomM": 0,
+      "topM": 16,
+      "hex": "#8a8272",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "S",
+      "alongPct": 30,
+      "widthM": 3,
+      "bottomM": 9,
+      "topM": 14,
+      "hex": "#168a4a",
+      "glows": false
+    },
+    {
+      "type": "canopy",
+      "side": "S",
+      "alongPct": 10,
+      "widthM": 9,
+      "bottomM": 3.5,
+      "topM": 4.5,
+      "hex": "#6d7073",
+      "glows": false
+    },
+    {
+      "type": "sign",
+      "side": "E",
+      "alongPct": 18,
+      "widthM": 7,
+      "bottomM": 4.5,
+      "topM": 6,
+      "hex": "#d2262e",
+      "glows": true
+    },
+    {
+      "type": "columns",
+      "side": "E",
+      "alongPct": 90,
+      "widthM": 6,
+      "bottomM": 0,
+      "topM": 15,
+      "hex": "#b9bec2",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "S",
+    "E"
+  ],
+  "notes": "Read as one block: S is the 1966 Desjardins part (concrete tower, dark glass bands); E is the newer tan brick wing with a dark grey Pharmaprix section at its south end and a light grey glazed bay. Roll says 3 floors; the tan wing shows 4 rows. GPS drift leaves the split between parts uncertain. N and W unseen; trees hide part of S."
+}

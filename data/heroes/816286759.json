@@ -1,0 +1,71 @@
+{
+  "osmId": 816286759,
+  "confidence": "medium",
+  "floors": 2,
+  "heightOverrideM": null,
+  "groundFloorM": 3,
+  "wallHex": "#a2948a",
+  "wallBySide": {},
+  "base": {
+    "heightM": 1.5,
+    "hex": "#8a827b"
+  },
+  "upper": null,
+  "trim": {
+    "hex": "#e4e2dc",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 2,
+    "heightM": 1.5,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#3c3c40",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#5f4d47"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 20,
+      "widthM": 7,
+      "bottomM": 6,
+      "topM": 10,
+      "hex": "#a2948a",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "W",
+      "alongPct": 45,
+      "widthM": 4,
+      "bottomM": 0,
+      "topM": 5,
+      "hex": "#d6d0bd",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "W",
+      "alongPct": 12,
+      "widthM": 3,
+      "bottomM": 0,
+      "topM": 4.5,
+      "hex": "#e4e2dc",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "N"
+  ],
+  "notes": "Hazy, backlit photo: grey-beige brick, cream siding on a set-back part, gabled porches, white stairs. 2 window rows over a raised basement (roll says 3 floors). Identity rests on position; a neighbour of the same style is possible. Roof colour from aerial."
+}

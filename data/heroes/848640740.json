@@ -1,0 +1,68 @@
+{
+  "osmId": 848640740,
+  "confidence": "high",
+  "floors": 1,
+  "heightOverrideM": null,
+  "groundFloorM": 7,
+  "wallHex": "#8c3f32",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#b7b6b0",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.4,
+    "gapM": 2.6,
+    "heightM": 3.5,
+    "sillM": 3
+  },
+  "windowsBySide": {},
+  "frameHex": "#d8d8d4",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "gable",
+    "hex": "#55585d"
+  },
+  "features": [
+    {
+      "type": "gable",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 10,
+      "bottomM": 7,
+      "topM": 12,
+      "hex": "#8c3f32",
+      "glows": false
+    },
+    {
+      "type": "porch",
+      "side": "W",
+      "alongPct": 50,
+      "widthM": 3,
+      "bottomM": 0,
+      "topM": 4.5,
+      "hex": "#b7b6b0",
+      "glows": false
+    },
+    {
+      "type": "spire",
+      "side": "centre",
+      "alongPct": 50,
+      "widthM": 2,
+      "bottomM": 11,
+      "topM": 17,
+      "hex": "#d5d6d4",
+      "glows": false
+    }
+  ],
+  "seenSides": [
+    "W",
+    "S"
+  ],
+  "notes": "NW gable front (three lancets, arched wood door, granite steps) and SW flank (paired lancets, buttresses) seen. Red brick, grey stone, slate gable roof, white louvred ridge turret."
+}

@@ -1,0 +1,36 @@
+{
+  "osmId": 155235400,
+  "confidence": "medium",
+  "floors": 4,
+  "heightOverrideM": null,
+  "groundFloorM": 4,
+  "wallHex": "#a35c41",
+  "wallBySide": {},
+  "base": null,
+  "upper": null,
+  "trim": {
+    "hex": "#2f4a3e",
+    "cornice": false,
+    "floorBands": false
+  },
+  "windows": {
+    "style": "punched",
+    "widthM": 1.2,
+    "gapM": 1.8,
+    "heightM": 2.4,
+    "sillM": 0.9
+  },
+  "windowsBySide": {},
+  "frameHex": "#2f4a3e",
+  "storefront": null,
+  "parapet": null,
+  "roof": {
+    "form": "flat",
+    "hex": "#8f918f"
+  },
+  "features": [],
+  "seenSides": [
+    "S"
+  ],
+  "notes": "Old red brick mill-type block, segmental-arched windows with dark green frames and sills, iron star tie anchors. Photo 2 shows part of the south facade; the lowest storey sits below the bridge deck. Photo 1 does not show the building. Other sides unseen."
+}
